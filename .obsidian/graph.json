@@ -1,0 +1,86 @@
+{
+  "collapse-filter": false,
+  "search": "-path:Templates -file:Templates -file:Welcome -file:Untitled -file:Kursplan",
+  "showTags": false,
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "showOrphans": true,
+  "collapse-color-groups": false,
+  "colorGroups": [
+    {
+      "query": "file:Übersicht",
+      "color": {
+        "a": 1,
+        "rgb": 14701138
+      }
+    },
+    {
+      "query": "file:Kursplan OR [up:Kursplan]",
+      "color": {
+        "a": 1,
+        "rgb": 15381256
+      }
+    },
+    {
+      "query": "file:Hardware OR [up:Hardware]",
+      "color": {
+        "a": 1,
+        "rgb": 8702998
+      }
+    },
+    {
+      "query": "file:Storage OR [up:Storage]",
+      "color": {
+        "a": 1,
+        "rgb": 440020
+      }
+    },
+    {
+      "query": "file:Backup OR [up:Backup]",
+      "color": {
+        "a": 1,
+        "rgb": 2278750
+      }
+    },
+    {
+      "query": "file:Proxmox OR [up:Proxmox]",
+      "color": {
+        "a": 1,
+        "rgb": 16347926
+      }
+    },
+    {
+      "query": "file:Netzwerk OR [up:Netzwerk]",
+      "color": {
+        "a": 1,
+        "rgb": 3900150
+      }
+    },
+    {
+      "query": "file:Docker OR [up:Docker]",
+      "color": {
+        "a": 1,
+        "rgb": 9133302
+      }
+    },
+    {
+      "query": "file:Sicherheit OR [up:Sicherheit]",
+      "color": {
+        "a": 1,
+        "rgb": 15485081
+      }
+    }
+  ],
+  "collapse-display": false,
+  "showArrow": true,
+  "textFadeMultiplier": -1.5,
+  "nodeSizeMultiplier": 1.25,
+  "lineSizeMultiplier": 1.1,
+  "collapse-forces": false,
+  "centerStrength": 0.572832886505809,
+  "repelStrength": 14.095814063797,
+  "linkStrength": 0.393599195710456,
+  "linkDistance": 52,
+  "scale": 1.099228450675237,
+  "close": false
+}

@@ -1,0 +1,12 @@
+{
+  "promptDelete": true,
+  "alwaysUpdateLinks": true,
+  "vimMode": false,
+  "attachmentFolderPath": "Attachments",
+  "foldHeading": true,
+  "foldIndent": true,
+  "showLineNumber": true,
+  "readableLineLength": false,
+  "spellcheck": false,
+  "propertiesInDocument": "visible"
+}

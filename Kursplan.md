@@ -1,0 +1,58 @@
+---
+up: "[[Übersicht]]"
+aliases:
+  - Tagesplan
+  - Zeitplan
+  - Ablauf
+tags:
+---
+## Tagesplan
+
+ - Tag 1
+	 - Vormittag: 
+		 - [[Vorstellung]]
+		 - [[Obsidian Installieren]]
+		 - [[Proxmox PVE installieren]], demonstrieren
+			 - Keine eig HW: In gruppe arbeiten
+			 - 10 Min blöcke
+				 - [[Virtualisierung und PVE Basics]]
+				 - [[RAID und ZFS]]
+	 - Nachmittag:
+		 - [[PBS VM installieren]]
+			 - Keine Eigene HW: Gruppenarbeit
+			 - 10 Min Blöcke
+				 - [[321 Backup Strategie]]
+				 - [[IP Addressen]]
+		 - [[Tailscale Installieren]]
+			 - Keine Eigene HW: Auf bereitgesteller VM installieren
+			 - 10 min
+				 - [[Port forwarding und DynDNS]]
+ - Tag 2
+	 - Vormittag:
+		 - [[VM Template Aufsetzen]] (10 min, nur script laufen lassen)
+			 - Requires: Datenspende, aka allen nen bundle an isos per skript draufladen
+		 - [[Docker installieren]]
+			 - Geht das auch per datenspende/ cache/ oä
+		 - [[Opencloud]] mit provided Docker Compose Installieren
+			 - 10 min block
+				 - Was ist docker
+		 - [[PBS Erstes Backup]]
+	 - Nachmittag
+		 - PBS Mach mal was kaputt/ Rollback
+		 - Mit vorgegebenen Compose Files dienste aufsetzen
+		 - Übriggebliebenes Troubleshooten
+		 - Optionnal 10 min
+			 - [[IPv6]]
+			 - [[Port forwarding und DynDNS]]
+- Tag 3 
+	 - [[Offsite Backup]]
+	 - [[File System Backup]]
+	 - Freies Arbeiten
+	 - Ausblick: 
+		 - [[HexOS]]
+		 - [[Syno]]
+		 - [[Ugreen]]
+		 - [[Sicherheit]]
+ - Tag 4
+	 - Alles Soweit festhalten das es zuhause wieder läuft
+	 - Heim IP adresse
