@@ -31,6 +31,7 @@ tags:
 	 - Vormittag:
 		 - [[VM Template Aufsetzen]] (10 min, nur script laufen lassen)
 			 - Requires: Datenspende, aka allen nen bundle an isos per skript draufladen
+		 - [[SSH]]
 		 - [[Docker installieren]]
 			 - Geht das auch per datenspende/ cache/ oä
 		 - [[Opencloud]] mit provided Docker Compose Installieren

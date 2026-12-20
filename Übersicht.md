@@ -8,6 +8,7 @@ tags:
 ---
 
 [[Kursplan]]
+[[Mein Homelab]]
 
 ## Themen
 - [[Hardware]]
@@ -17,6 +18,12 @@ tags:
 - [[Netzwerk]]
 - [[Docker]]
 - [[Sicherheit]]
+
+## Cheat Sheets
+- [[Terminal Cheat Sheet]]
+- [[PVE Cheat Sheet]]
+- [[Docker Cheat Sheet]]
+- [[Tailscale Cheat Sheet]]
 
 ## ToDo
 Deren IP zuhause ist anders, wie mit umgehen

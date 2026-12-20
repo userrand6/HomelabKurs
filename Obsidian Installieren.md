@@ -31,3 +31,24 @@ TBD
 
 # In Obsidian öffnen: (File-Open Vault)
 ![[Pasted image 20261218201129.png]]
+
+# Wichtige Shortcuts
+| Mac | Windows / Linux | Funktion |
+| --- | --- | --- |
+| Cmd+O | Strg+O | Quick Switcher: blitzschnell jede Notiz suchen & öffnen (wichtigster Shortcut!) |
+| Cmd+P | Strg+P | Command Palette: alle Obsidian-Befehle suchen |
+| Cmd+Shift+F | Strg+Shift+F | Volltextsuche im ganzen Vault |
+| Cmd+F | Strg+F | In aktueller Notiz suchen |
+| Cmd+N | Strg+N | Neue Notiz erstellen |
+| Cmd+E | Strg+E | Zwischen Bearbeiten und Leseansicht wechseln |
+| Cmd+W | Strg+W | Aktuellen Tab schließen |
+| Cmd+Klick | Strg+Klick | Link in neuem Tab öffnen |
+| [[ tippen | [[ tippen | Link zu anderer Notiz einfügen |
+| / tippen | / tippen | Slash-Command (Tabelle, Codeblock, Callout einfügen) |
+
+# Alternativen (Open Source / ohne Obsidian)
+- Alles hier ist normales Markdown -> ihr könnt den Ordner auch einfach direkt in einem anderen Editor öffnen
+- Ein paar Obsidian-Extras fallen dann weg (Graph View, klickbare up/next-Properties, ggf. Bildvorschauen)
+- Gute Alternativen:
+	- VS Code / VSCodium + [Foam](https://foambubble.github.io/foam/): Repo als Ordner öffnen, bringt Wikilinks, Backlinks und Graph View mit
+	- Neovim + [obsidian.nvim](https://github.com/epwalsh/obsidian.nvim): für alle, die schon Neovim nutzen (Wikilinks, Frontmatter, aliases im Terminal)
