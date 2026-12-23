@@ -6,7 +6,7 @@ Kurs-Materialien und Dokumentations-Vorlage für einen 4-tägigen Einsteiger-Hom
 
 1. **Repo holen:** Entweder per Git klonen:
    ```bash
-   git clone <REPO-URL>
+   git clone https://github.com/userrand6/HomelabKurs.git
    ```
    oder oben rechts auf **Code → Download ZIP** klicken und entpacken (kein Git nötig).
 2. **In Obsidian öffnen:** Obsidian installieren (siehe [Obsidian Installieren](Obsidian%20Installieren.md)) → **Open folder as vault** → diesen Ordner auswählen.
@@ -31,6 +31,26 @@ Kurs-Materialien und Dokumentations-Vorlage für einen 4-tägigen Einsteiger-Hom
 - [Docker Cheat Sheet](Docker%20Cheat%20Sheet.md)
 - [Tailscale Cheat Sheet](Tailscale%20Cheat%20Sheet.md)
 
-## Hinweis zu eigenen Forks
+## Eigene Notizen auf GitHub sichern (Privates Repo)
 
-Falls du deine eigenen Notizen (z. B. `Mein Homelab.md`) in ein eigenes Git-Repo pushst: **niemals echte Passwörter, Private Keys oder Encryption Keys committen** (und das eigene Repo am besten auf *Private* stellen).
+**Wichtig:** Ein GitHub-Fork eines öffentlichen Repositories kann auf GitHub **nicht** auf *Private* gestellt werden!
+
+Wenn du deine eigenen Notizen (z. B. `Mein Homelab.md` mit deinen Heim-IPs und Diensten) auf GitHub sichern möchtest, lege stattdessen ein **neues privates Repository** an und pushe deinen Ordner dorthin (oder nutze **Use this template**, falls aktiviert):
+
+```bash
+# Nach dem Klonen das Remote auf dein neues privates Repo umbiegen:
+git remote set-url origin <DEINE-PRIVATE-REPO-URL>
+git push -u origin main
+```
+
+Unabhängig davon gilt immer: **niemals echte Passwörter, Private Keys oder Encryption Keys committen** (die gehören in einen Passwortmanager).
+
+## Hinweis zur Erstellung (KI-Nutzung)
+
+Kurskonzept, Struktur, Themenauswahl und Praxistipps stammen von der Kursleitung. Signifikante teile der Texte, Übersichten und Beispiel-Vorlagen in diesem Repository wurden mit KI-Unterstützung erstellt bzw. ausformuliert und anschließend geprüft und angepasst.
+
+## Lizenz
+
+Die Kursmaterialien und Texte in diesem Repository stehen unter der [Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)](https://creativecommons.org/licenses/by-sa/4.0/deed.de) Lizenz (siehe [LICENSE](LICENSE)). Du darfst die Inhalte frei verwenden, anpassen und weitergeben – bei Namensnennung und Weitergabe unter derselben Lizenz.
+
+Enthaltene Konfigurations- und Code-Snippets (z. B. `compose.yaml` und Shell-Befehle) dürfen darüber hinaus frei ohne Einschränkung verwendet werden (MIT).

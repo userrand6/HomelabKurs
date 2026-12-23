@@ -35,7 +35,7 @@ tags:
 - [ ] [[Syncthing]] - P2P-Dateisync mit Docker Compose, Sync-ist-kein-Backup-Hinweis & Praxis-Tipps
 - [ ] [[Lokale LLMs]] - Lokale KI (Hinweis auf Tempo, Qwen 3.5 auf CPU/8 GB RAM, Qwen4 + Strata, Ollama + Open WebUI)
 - [ ] [[Datenverschlüsselung]] - Pro/Contra (inkl. Datenverlust & Drive RMA), Single-PVE ZFS Encryption, TrueNAS NFS Shares, Datenleck-Warnungen (Swap etc.), Stichwortliste weiterer Optionen
-- [ ] [[README]] - GitHub-Startseite mit Schnellstart, Kurs-Überblick und allen Links (GitHub-kompatibel URL-kodiert)
+- [ ] [[README]] - GitHub-Startseite mit Schnellstart, Kurs-Überblick, allen Links, KI-Hinweis und Lizenz (CC BY-SA 4.0, neue LICENSE-Datei)
 - [ ] [[TrueNAS]] - Ausblick TrueNAS Scale vs Proxmox
 - [ ] [[Alter Laptop & Raspberry Pi]] - LidSwitch, Akku-Ladelimit, ARM / USB-SSD Hinweis
 - [ ] [[Weitere Selfhosted Tools]] - Übersichtstabelle inkl. Seafile, Home Assistant, Nextcloud, Jellyfin u. v. m.
