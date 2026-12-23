@@ -15,10 +15,16 @@ Eins der wichtigsten Dinge an einem Homelab ist die Dokumentation. Ihr werdet ve
 brew install obsidian
 ```
 ### Linux
-```
-tbd
+```bash
+# Flatpak (funktioniert auf fast jeder Distro)
+flatpak install flathub md.obsidian.Obsidian
+
+# Arch
+
+sudo pacman -S obsidian
 ```
 
+oder AppImage / .deb von https://obsidian.md/download
 ### Windows
 ```powershell
 winget install Obsidian.Obsidian
@@ -26,11 +32,12 @@ winget install Obsidian.Obsidian
 oder Installer von https://obsidian.md/download
 
 # Dieses Repo Klonen
-TBD
+https://github.com/userrand6/HomelabKurs.git
+
 
 
 # In Obsidian öffnen: (File-Open Vault)
-![[Pasted image 20261218201129.png]]
+![[Pasted image 20261218201129.png|160]]
 
 # Wichtige Shortcuts
 | Mac | Windows / Linux | Funktion |

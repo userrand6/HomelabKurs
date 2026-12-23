@@ -18,7 +18,7 @@ tags:
 - [x] [[Docker installieren]] - Was ist Docker + Installation + Gruppenrechte + Ordnerstruktur
 - [x] [[Opencloud]] - Kurzinfo, Compose-Start, HTTPS via tailscale serve, Frontmatter gefixt
 - [x] [[Sicherheit]] - Basis-Checkliste ergänzt, Backticks entfernt
-- [ ] [[Obsidian Installieren]] - Kaputten Doppelklammer-Wikilink in der Shortcut-Tabelle bereinigt
+- [x] [[Obsidian Installieren]] - Kaputten Doppelklammer-Wikilink in der Shortcut-Tabelle bereinigt
 
 ## Batch 2: Freies Arbeiten, Tag 4 & Hardening (bitte prüfen)
 ### Neu erstellt
@@ -35,6 +35,7 @@ tags:
 - [ ] [[Syncthing]] - P2P-Dateisync mit Docker Compose, Sync-ist-kein-Backup-Hinweis & Praxis-Tipps
 - [ ] [[Lokale LLMs]] - Lokale KI (Hinweis auf Tempo, Qwen 3.5 auf CPU/8 GB RAM, Qwen4 + Strata, Ollama + Open WebUI)
 - [ ] [[Datenverschlüsselung]] - Pro/Contra (inkl. Datenverlust & Drive RMA), Single-PVE ZFS Encryption, TrueNAS NFS Shares, Datenleck-Warnungen (Swap etc.), Stichwortliste weiterer Optionen
+- [ ] [[README]] - GitHub-Startseite mit Schnellstart, Kurs-Überblick und allen Links (GitHub-kompatibel URL-kodiert)
 - [ ] [[TrueNAS]] - Ausblick TrueNAS Scale vs Proxmox
 - [ ] [[Alter Laptop & Raspberry Pi]] - LidSwitch, Akku-Ladelimit, ARM / USB-SSD Hinweis
 - [ ] [[Weitere Selfhosted Tools]] - Übersichtstabelle inkl. Seafile, Home Assistant, Nextcloud, Jellyfin u. v. m.
@@ -62,3 +63,4 @@ tags:
 - [ ] [[VM Template Aufsetzen]] - unattended-upgrades direkt in Cloud-Init packages aufgenommen
 - [ ] [[Heimserver Hardening]] - Hinweis zu 50unattended-upgrades und manuellem PVE/PBS-Update ergänzt
 - [ ] [[Mein Homelab]] - Checkboxes für Failure Alerts und Unattended-Upgrades ergänzt
+- [ ] [[Obsidian Installieren]] - Linux-Installationsbefehle (Flatpak, Arch, AppImage/.deb) ergänzt
