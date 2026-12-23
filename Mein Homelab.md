@@ -48,6 +48,8 @@ tags:
 - SSH-Key (welcher Laptop / wo gespeichert):
 - Tailscale Key Expiry auf Servern deaktiviert: [ ]
 - Non-Subscription Updates (PVE + PBS) aktiv: [ ]
+- PVE / PBS Failure Alerts (Mail / ntfy) getestet: [ ]
+- Unattended-Upgrades auf Debian-VMs aktiv: [ ]
 
 ## Änderungslog
 | Datum | Was geändert | Warum / Notiz |

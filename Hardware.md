@@ -10,8 +10,10 @@ tags:
 
 ## Einrichtung & Grundlagen
 - [[Proxmox PVE installieren]] (BIOS/UEFI, Virtualisierung aktivieren, Memtest)
+- [[Alter Laptop & Raspberry Pi]]
 
 ## Alternativen / Fertig-NAS (Ausblick)
+- [[TrueNAS]]
 - [[HexOS]]
 - [[Syno]]
 - [[Ugreen]]

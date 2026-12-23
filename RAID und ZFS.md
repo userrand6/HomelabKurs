@@ -25,6 +25,7 @@ next: "[[Proxmox PVE installieren]]"
 - Snapshots in Sekunden, fast ohne extra Speicherplatz
 - Checksums: ZFS speichert für jeden einzelnen Datenblock eine Prüfsumme
 - RAM-Cache (ARC): ZFS nutzt freien RAM als schnellen Cache -> nicht erschrecken, wenn RAM in Proxmox voll aussieht, ZFS gibt ihn für VMs automatisch wieder frei
+- Failure Alerts wichtig: Ein Mirror hilft nichts, wenn Platte 1 unbemerkt stirbt und Monate später Platte 2 folgt -> Proxmox Notifications aktivieren (warnt automatisch bei SMART- und ZFS-Fehlern, siehe [[Uptime Kuma & Updates]])
 
 ## Bitrot (Silent Data Corruption)
 - Über Jahre kippen auf HDDs und SSDs unbemerkt einzelne Bits (Alterung der Zellen/Magnetfelder, Firmware-Bugs, kosmische Strahlung)

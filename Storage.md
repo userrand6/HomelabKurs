@@ -13,6 +13,7 @@ Alles rund um Festplatten, Dateisysteme und Ausfallsicherheit (wichtig: Storage/
 
 ## Praxis
 - [[File System Backup]]
+- [[Datenverschlüsselung]]
 
 ## Siehe auch
 - [[Backup]]

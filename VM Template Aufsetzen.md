@@ -30,6 +30,7 @@ packages:
   - git
   - curl
   - zsh
+  - unattended-upgrades
 runcmd:
   - [systemctl, enable, --now, qemu-guest-agent]
   # Optional Docker direkt mitinstallieren:

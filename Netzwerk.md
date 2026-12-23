@@ -16,6 +16,8 @@ Netzwerkgrundlagen fürs Heimnetz und sicherer Fernzugriff aufs Homelab.
 
 ## Anleitungen
 - [[Tailscale Installieren]]
+- [[HTTPS & Eigene Domain]]
+- [[Zuhause einrichten (Heim-IP)]]
 - [[SSH]]
 - [[Tailscale Cheat Sheet]]
 

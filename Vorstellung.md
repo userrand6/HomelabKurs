@@ -26,6 +26,10 @@ next: "[[Obsidian Installieren]]"
 		- Intuitive Verwaltung von Inkrementellen backups -> Ihr könnt viel ausprobieren und Wenig kaputt machen
 	- Docker für dienste
 	- Tailscale für zugriff
+- Hoffentlich guter middle ground für Alle:
+	- Wenn ihr so ein Setup wollt, perfekt
+	- Wenn ihr nen einfacheres setup wollt, kriegt ihr gute grundlangen, und einfach bleibt auch oft nicht einfach
+	- 
 ## Alle Mal aufstellen nach vorwissen, Sitzordnung 2er Teams nicht durchmischt, Teams mit viel Erfahrung bitte neben Teams mit weniger setzen
 
 

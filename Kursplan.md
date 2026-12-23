@@ -48,12 +48,13 @@ tags:
 - Tag 3 
 	 - [[Offsite Backup]]
 	 - [[File System Backup]]
-	 - Freies Arbeiten
+	 - [[Freies Arbeiten]]
 	 - Ausblick: 
+		 - [[TrueNAS]]
 		 - [[HexOS]]
 		 - [[Syno]]
 		 - [[Ugreen]]
 		 - [[Sicherheit]]
  - Tag 4
 	 - Alles Soweit festhalten das es zuhause wieder läuft
-	 - Heim IP adresse
+	 - [[Zuhause einrichten (Heim-IP)]]

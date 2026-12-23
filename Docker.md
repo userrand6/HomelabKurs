@@ -12,6 +12,15 @@ Containerisierung mit Docker und Bereitstellung von Self-Hosting-Diensten über 
 ## Anleitungen
 - [[Docker installieren]]
 - [[Opencloud]]
+- [[Freies Arbeiten]]
+- [[Immich]]
+- [[Paperless-ngx]]
+- [[Vaultwarden]]
+- [[AdGuard Home]]
+- [[Homepage]]
+- [[Syncthing]]
+- [[Lokale LLMs]]
+- [[Weitere Selfhosted Tools]]
 - [[Docker Cheat Sheet]]
 
 ## Siehe auch

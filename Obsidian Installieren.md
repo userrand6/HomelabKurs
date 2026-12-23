@@ -43,7 +43,7 @@ TBD
 | Cmd+E | Strg+E | Zwischen Bearbeiten und Leseansicht wechseln |
 | Cmd+W | Strg+W | Aktuellen Tab schließen |
 | Cmd+Klick | Strg+Klick | Link in neuem Tab öffnen |
-| [[ tippen | [[ tippen | Link zu anderer Notiz einfügen |
+| Zweimal [ tippen | Zweimal [ tippen | Link zu anderer Notiz einfügen |
 | / tippen | / tippen | Slash-Command (Tabelle, Codeblock, Callout einfügen) |
 
 # Alternativen (Open Source / ohne Obsidian)
