@@ -434,3 +434,122 @@
     ]
   }
 }
+
+
+// ── Stichwort-Folie (wenige Schlagworte zum freien Sprechen) ──────────────────
+
+#let keyword-slide(
+  title: "",
+  section: auto,
+  doc: none,
+  next: none,
+  badge: none,
+  headline: none,
+  keywords: (),
+) = {
+  assert(
+    keywords.len() <= 4,
+    message: "Maximal 4 Stichwort-Karten pro Stichwort-Folie erlaubt!",
+  )
+
+  pagebreak(weak: true)
+  context {
+    let t = get-theme()
+    let cols = if keywords.len() == 3 {
+      (1fr, 1fr, 1fr)
+    } else if keywords.len() >= 2 {
+      (1fr, 1fr)
+    } else {
+      (1fr,)
+    }
+    let is-three = keywords.len() == 3
+
+    block(
+      width: 100%,
+      height: 100%,
+      fill: t.bg,
+      inset: (x: 42pt, top: 26pt, bottom: 20pt),
+    )[
+      #place(top + left, hide(heading(level: 2, outlined: true, bookmarked: true)[#title]))
+      #grid(
+        rows: (auto, 1fr, auto),
+        row-gutter: 18pt,
+        // 1. Header (identisch zu slide)
+        block(width: 100%)[
+          #grid(
+            columns: (1fr, auto),
+            align: horizon,
+            column-gutter: 12pt,
+            grid(
+              columns: (auto, auto),
+              column-gutter: 10pt,
+              align: horizon,
+              {
+                let sec = if section == auto { section-label-state.get() } else { section }
+                if sec != "" {
+                  text(size: 10pt, weight: "bold", fill: t.accent, tracking: 0.07em)[#upper(sec)]
+                }
+              },
+              if badge != none {
+                pill-badge(
+                  badge,
+                  t,
+                  fill: t.badge-bg,
+                  stroke-color: t.badge-border,
+                  text-color: t.badge-text,
+                )
+              },
+            ),
+            if doc != none { obsidian-pill(doc, t) },
+          )
+          #v(8pt)
+          #block(width: 100%, above: 0pt, below: 0pt, stroke: (bottom: 0.85pt + t.line), inset: (bottom: 12pt))[
+            #text(size: 27pt, weight: "bold", fill: t.ink, tracking: -0.015em)[#title]
+          ]
+        ],
+        // 2. Body: optional große Kernaussage + 2–4 luftige Stichwort-Karten
+        align(left + horizon)[
+          #if headline != none [
+            #block(width: 100%, below: 20pt)[
+              #text(size: 22pt, weight: "semibold", fill: t.ink, tracking: -0.01em)[#headline]
+            ]
+          ]
+          #if keywords.len() > 0 [
+            #grid(
+              columns: cols,
+              column-gutter: if is-three { 16pt } else { 18pt },
+              row-gutter: 16pt,
+              ..keywords.map(entry => {
+                let is-pair = type(entry) == array
+                let term = if is-pair { entry.at(0) } else { entry }
+                let sub = if is-pair and entry.len() > 1 { entry.at(1) } else { none }
+                block(
+                  width: 100%,
+                  fill: t.card-bg,
+                  stroke: if is-three {
+                    (top: 3.5pt + t.accent, rest: 0.85pt + t.line)
+                  } else {
+                    (left: 3.5pt + t.accent, rest: 0.85pt + t.line)
+                  },
+                  radius: 6pt,
+                  inset: (x: 18pt, y: if is-three { 20pt } else { 16pt }),
+                )[
+                  #text(size: if is-three { 20pt } else { 19pt }, weight: "bold", fill: t.ink)[#term]
+                  #if sub != none [
+                    #v(6pt)
+                    #text(size: 13.5pt, fill: t.muted)[
+                      #set par(leading: 0.45em)
+                      #sub
+                    ]
+                  ]
+                ]
+              }),
+            )
+          ]
+        ],
+        // 3. Footer
+        slide-footer(t, next: next),
+      )
+    ]
+  }
+}

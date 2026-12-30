@@ -5,7 +5,7 @@ aliases:
   - Proxmox Backup Server
   - PBS
 tags:
-next: "[[IP Addressen]]"
+next: "[[IP Adressen]]"
 ---
 ## Warum PBS als VM
 - Im Kurs läuft PBS als VM auf eurem PVE, damit wir sofort inkrementelle Backups und Rollbacks üben können

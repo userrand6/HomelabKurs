@@ -9,6 +9,11 @@ aliases:
   - Strata
 tags:
 ---
+## Links
+- Ollama: https://ollama.com
+- Open WebUI Projekt: https://github.com/open-webui/open-webui
+- Open WebUI Docker Getting Started: https://docs.openwebui.com/getting-started/
+
 ## Hinweis vorab: Alles ändert sich extrem schnell
 - Im Bereich lokaler KI passiert aktuell in wenigen Monaten so viel wie anderswo in Jahren
 - Konkrete Modellnamen, Quantisierungen und Engines unten sind eine Momentaufnahme – schaut in ein paar Monaten einfach nach den jeweils aktuellen Modellen und Engines, die Grundprinzipien bleiben aber gleich
@@ -19,7 +24,7 @@ tags:
 - Realistische Erwartung auf kleinem Homelab (ohne dicke GPU): langsamer und schwächer als große Cloud-Modelle, aber für Zusammenfassungen, Entwürfe, lokale Suche und Privatsphäre erstaunlich brauchbar
 
 ## Was auf kleiner Hardware (CPU + 8 GB RAM) geht
-- Quantisierung (z. B. 4-Bit / Q4 GGUF): schrumpft Modelle auf einen Bruchteil der Größe mit kaum Qualitätsverlust
+- Quantisierung (z. B. 4-Bit / Q4 GGUF): schrumpft Modelle auf einen Bruchteil der Größe (Vergleichbar zu Modellen aus 2024)
 - Beispiel Qwen 3.5 (kleine Varianten wie Qwen3.5-2B oder Qwen3.5-4B in Q4):
 	- Läuft komplett auf der CPU schon ab ca. 8 GB RAM ohne Grafikkarte
 	- Geschwindigkeit: je nach CPU ein paar bis ~10+ Tokens pro Sekunde (reicht gut zum Mitlesen)

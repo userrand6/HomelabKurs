@@ -9,6 +9,10 @@ aliases:
   - Unattended Updates
 tags:
 ---
+## Links
+- Projekt: https://github.com/louislam/uptime-kuma
+- Docker Getting Started: https://github.com/louislam/uptime-kuma#-quick-start
+
 ## Failure Alerts in Proxmox & PBS (sehr wichtig!)
 - Ohne Alerts bleiben kaputte Backups, sterbende SSDs (SMART-Fehler) oder ein degradierter ZFS-Pool oft monatelang unbemerkt
 - Proxmox VE (ab PVE 8.1 eingebaut):
@@ -36,8 +40,11 @@ services:
 ```
 Starten mit docker compose up -d -> danach im Browser auf Port 3001 einrichten.
 
-## Unattended Updates & CVEs
+## Unattended Updates 
 - Debian-VMs (empfohlen): unattended-upgrades installiert Sicherheitsupdates automatisch im Hintergrund (siehe [[Heimserver Hardening]])
-- Proxmox PVE & PBS (lieber manuell!): keine blinden Auto-Updates auf dem Hypervisor (Kernel-Updates brauchen Reboot, gelegentlich Breaking Changes) -> stattdessen über Proxmox Notifications an neue Updates erinnern lassen und 1x im Monat mit apt update && apt dist-upgrade updaten
-- Docker Images: lieber Diun (Docker Image Update Notifier) als blindes Watchtower-Auto-Update -> ihr bekommt eine Meldung bei neuen Images und macht vor großen Updates kurz ein Backup / Snapshot
-- CVEs (bekannte Sicherheitslücken): Wenn eure Dienste nur über [[Tailscale Installieren]] erreichbar sind, ist der Zeitdruck deutlich kleiner – trotzdem regelmäßig patchen
+- Proxmox PVE & PBS (lieber manuell): keine blinden Auto-Updates auf dem Hypervisor (Kernel-Updates brauchen Reboot, gelegentlich Breaking Changes) -> stattdessen über Proxmox Notifications an neue Updates erinnern lassen und 1x im Monat mit apt update && apt dist-upgrade updaten
+- Docker Auto-Updates & Update-Check (mit nächtlichen PBS-Backups im Homelab gut machbar – am besten Major-Tags pinnen, z. B. :1 oder :7-alpine):
+	- Watchtower (aktiver Fork https://github.com/nicholas-fedor/watchtower, Image nickfedor/watchtower): einfachstes Auto-Update im Hintergrund (Achtung: das alte containrrr/watchtower wurde Ende 2025 archiviert -> unbedingt den aktiven Fork nutzen)
+	- WUD / What's Up Docker (https://github.com/getwud/wud): übersichtliche Web-UI, benachrichtigt per ntfy/Discord/Mail und kann per Semver-Regel z. B. kleine Updates automatisch einspielen und bei Major-Versionen nur warnen
+	- Dockge Enhanced (https://github.com/Aerya/Dockge-Enhanced): Compose-Web-UI (erweiterter Fork von Dockge) mit eingebautem Update-Check, Rollback, Trivy-CVE-Scan und Benachrichtigungen in einem Tool
+	- Wenn alles nur über [[Tailscale Installieren]] erreichbar ist und regelmäßig gepatcht wird, ist der Zeitdruck deutlich kleiner

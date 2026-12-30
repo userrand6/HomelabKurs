@@ -4,7 +4,7 @@ aliases:
   - Obsidian
   - Dokumentation
 tags:
-next: "[[RAID und ZFS]]"
+next: "[[Proxmox PVE installieren]]"
 ---
 ## Dokumentation
 Eins der wichtigsten Dinge an einem Homelab ist die Dokumentation. Ihr werdet vergessen was ihr getan habt, da kann euch eine ausreichende dokumentation sehr viel Zeit und nerven sparen. Daher meine Empfehlung: Probiert Obsidian für diesen Kurs aus.

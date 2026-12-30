@@ -6,7 +6,7 @@ aliases:
   - Bitrot
 tags:
   - fleeting
-next: "[[Proxmox PVE installieren]]"
+next: "[[321 Backup Strategie]]"
 ---
 ## RAID (Redundant Array of Independent Disks)
 - Mehrere Festplatten zu einem logischen Speicher zusammenschalten (für Ausfallsicherheit und/oder Geschwindigkeit)

@@ -6,7 +6,7 @@ tags:
 next: "[[Offsite Backup]]"
 ---
 ## Warum IPv6
-- IPv4 hat nur ca. 4,3 Milliarden Adressen und ist seit Jahren voll (siehe [[IP Addressen]])
+- IPv4 hat nur ca. 4,3 Milliarden Adressen und ist seit Jahren voll (siehe [[IP Adressen]])
 - IPv6 nutzt 128 Bit statt 32 Bit -> genug Adressen für mehrere Milliarden IPs pro Sandkorn auf der Erde
 - Schreibweise: 8 Blöcke in Hexadezimal mit Doppelpunkten, z. B. 2001:db8::1 (führende Nullen darf man weglassen, einen Block aus Nullen mit :: abkürzen)
 

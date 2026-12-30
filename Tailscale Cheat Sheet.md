@@ -20,6 +20,7 @@ tags:
 | tailscale up --advertise-routes=192.168.178.0/24 | Lokales Subnetz freigeben (im Admin-Panel genehmigen) |
 | tailscale serve --bg https+insecure://localhost:8006 | Lokalen HTTPS-Dienst (z. B. PVE) mit gültigem Cert freigeben |
 | tailscale serve --bg http://localhost:8080 | Lokalen HTTP-Dienst (z. B. Docker-App) per HTTPS freigeben |
+| tailscale serve --bg --https=8443 http://localhost:8080 | Zweiten Dienst auf derselben VM über eigenen HTTPS-Port freigeben |
 | tailscale serve status | Aktive Serve-Weiterleitungen anzeigen |
 | tailscale serve reset | Alle Serve-Regeln zurücksetzen |
 

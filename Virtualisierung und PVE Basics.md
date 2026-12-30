@@ -5,7 +5,7 @@ aliases:
   - Virtualisierung
   - VM vs LXC
 tags:
-next: "[[321 Backup Strategie]]"
+next: "[[RAID und ZFS]]"
 ---
 ## Was ist Virtualisierung
 
@@ -15,7 +15,7 @@ next: "[[321 Backup Strategie]]"
   - Dienste sauber trennen (geht einer kaputt, laufen die anderen weiter)
   - Einfach testen, zurückrollen und auf neue Hardware umziehen
   - Hardware besser auslasten statt für alles einen eigenen PC
-  - Insbesondere Proxmox: Einfache inkrementelle BAckups
+  - Insbesondere Proxmox: Einfache inkrementelle Backups
 - VM vs Container (LXC)
   - VM: eigenes Betriebssystem, stärker isoliert, etwas mehr Overhead (im Kurs nutzen wir hauptsächlich VMs + Docker)
   - LXC: teilt sich den Linux-Kernel mit dem Host, extrem leichtgewichtig

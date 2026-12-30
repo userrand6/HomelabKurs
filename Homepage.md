@@ -5,6 +5,10 @@ aliases:
   - Startseite
 tags:
 ---
+## Links
+- Projekt: https://gethomepage.dev
+- Docker Getting Started: https://gethomepage.dev/installation/docker/
+
 ## Was ist Homepage
 - Schnelle, sehr aufgeräumte Startseite (Dashboard) für alle eure Homelab-Dienste
 - Zeigt neben Links auch Live-Widgets (z. B. CPU/RAM von Proxmox, laufende Docker-Container, AdGuard-Statistiken, Immich-Fotos)

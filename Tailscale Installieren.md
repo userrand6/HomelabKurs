@@ -13,15 +13,15 @@ next: "[[Port forwarding und DynDNS]]"
 - Tailscale-IPs liegen im reservierten Bereich 100.64.0.0/10 (fangen immer mit 100.x.x.x an) und kollidieren nie mit eurem Heimnetz (192.168.x.x)
 
 ## Installation
-- Hinweis für alle ohne eigene Hardware (nur VM): macht die Schritte direkt in eurer bereitgestellten VM und lasst das Subnet Routing einfach weg (Schritt 4 überspringen und bei Schritt 5 nur tailscale up nutzen)
+- Hinweis für alle mit bereitgestellter Nested-PVE-VM (ohne eigene Hardware): Tailscale und die Subnetz-Route sind beim Start eurer VM schon eingerichtet -> ihr braucht nur noch die Schritte unter Wichtige Einstellungen & HTTPS (und falls ihr später Tailscale direkt auf einer einzelnen Linux-VM oder einem Raspberry Pi ohne Proxmox nutzt, lasst einfach Schritt 4 weg und nutzt nur tailscale up)
 
 1. Kostenlosen Account auf tailscale.com erstellen und die Tailscale App auf Laptop / Handy installieren
-2. Auf dem PVE-Node die Shell öffnen (bzw. Terminal in eurer bereitgestellten VM)
+2. Auf dem PVE-Node die Shell öffnen
 3. Tailscale installieren:
 	```bash
 	curl -fsSL https://tailscale.com/install.sh | sh
 	```
-4. IP-Forwarding aktivieren (nur auf PVE für Subnet Routing, in reiner VM überspringen):
+4. IP-Forwarding aktivieren (für Subnet Routing auf PVE; auf einer einzelnen Linux-VM / Raspberry Pi ohne Subnet Router überspringen):
 	```bash
 	echo 'net.ipv4.ip_forward = 1' >> /etc/sysctl.d/99-tailscale.conf && sysctl -p /etc/sysctl.d/99-tailscale.conf
 	```
@@ -30,7 +30,7 @@ next: "[[Port forwarding und DynDNS]]"
 	# Auf PVE (mit Subnet Router, z. B. 192.168.1.0/24)
 	tailscale up --advertise-routes=EUER-SUBNETZ/24
 
-	# In reiner VM (ohne eigene Hardware)
+	# Auf einzelner Linux-VM / Raspberry Pi (ohne Subnet Router)
 	tailscale up
 	```
 

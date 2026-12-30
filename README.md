@@ -16,11 +16,11 @@ Kurs-Materialien und Dokumentations-Vorlage für einen 4-tägigen Einsteiger-Hom
 ## Kurs-Überblick
 
 - **Tag 1 – Grundlagen, Proxmox, Backup & Fernzugriff:**
-  [Vorstellung](Vorstellung.md) · [Obsidian Installieren](Obsidian%20Installieren.md) · [Proxmox PVE installieren](Proxmox%20PVE%20installieren.md) · [Virtualisierung und PVE Basics](Virtualisierung%20und%20PVE%20Basics.md) · [RAID und ZFS](RAID%20und%20ZFS.md) · [PBS VM installieren](PBS%20VM%20installieren.md) · [321 Backup Strategie](321%20Backup%20Strategie.md) · [IP Addressen](IP%20Addressen.md) · [Tailscale Installieren](Tailscale%20Installieren.md) · [Port forwarding und DynDNS](Port%20forwarding%20und%20DynDNS.md)
+  [Vorstellung](Vorstellung.md) · [Obsidian Installieren](Obsidian%20Installieren.md) · [Proxmox PVE installieren](Proxmox%20PVE%20installieren.md) · [Virtualisierung und PVE Basics](Virtualisierung%20und%20PVE%20Basics.md) · [RAID und ZFS](RAID%20und%20ZFS.md) · [PBS VM installieren](PBS%20VM%20installieren.md) · [321 Backup Strategie](321%20Backup%20Strategie.md) · [IP Adressen](IP%20Adressen.md) · [Tailscale Installieren](Tailscale%20Installieren.md) · [Port forwarding und DynDNS](Port%20forwarding%20und%20DynDNS.md)
 - **Tag 2 – VM-Templates, SSH, Docker & erstes Backup:**
   [VM Template Aufsetzen](VM%20Template%20Aufsetzen.md) · [SSH](SSH.md) · [Docker installieren](Docker%20installieren.md) · [Opencloud](Opencloud.md) · [PBS Erstes Backup](PBS%20Erstes%20Backup.md) · Optional: [IPv6](IPv6.md)
 - **Tag 3 – Offsite-Backups, Freies Arbeiten & Ausblick:**
-  [Offsite Backup](Offsite%20Backup.md) · [File System Backup](File%20System%20Backup.md) · [Freies Arbeiten](Freies%20Arbeiten.md) ([Immich](Immich.md), [Paperless-ngx](Paperless-ngx.md), [Vaultwarden](Vaultwarden.md), [Syncthing](Syncthing.md), [AdGuard Home](AdGuard%20Home.md), [Homepage](Homepage.md), [Uptime Kuma & Updates](Uptime%20Kuma%20%26%20Updates.md), [Lokale LLMs](Lokale%20LLMs.md), [Weitere Selfhosted Tools](Weitere%20Selfhosted%20Tools.md)) · Ausblick: [TrueNAS](TrueNAS.md), [HexOS](HexOS.md), [Syno](Syno.md), [Ugreen](Ugreen.md), [Alter Laptop & Raspberry Pi](Alter%20Laptop%20%26%20Raspberry%20Pi.md), [Sicherheit](Sicherheit.md), [Heimserver Hardening](Heimserver%20Hardening.md), [Datenverschlüsselung](Datenverschl%C3%BCsselung.md), [HTTPS & Eigene Domain](HTTPS%20%26%20Eigene%20Domain.md)
+  [Offsite Backup](Offsite%20Backup.md) · [File System Backup](File%20System%20Backup.md) · [Freies Arbeiten](Freies%20Arbeiten.md) ([Immich](Immich.md), [Paperless-ngx](Paperless-ngx.md), [Vaultwarden](Vaultwarden.md), [Syncthing](Syncthing.md), [AdGuard Home & Pi-hole](AdGuard%20Home%20%26%20Pi-hole.md), [Homepage](Homepage.md), [Uptime Kuma & Updates](Uptime%20Kuma%20%26%20Updates.md), [Lokale LLMs](Lokale%20LLMs.md), [Home Assistant](Home%20Assistant.md), [Weitere Selfhosted Tools](Weitere%20Selfhosted%20Tools.md)) · Ausblick: [TrueNAS](TrueNAS.md), [HexOS](HexOS.md), [Syno](Syno.md), [Ugreen](Ugreen.md), [Alter Laptop & Raspberry Pi](Alter%20Laptop%20%26%20Raspberry%20Pi.md), [Sicherheit](Sicherheit.md), [Heimserver Hardening](Heimserver%20Hardening.md), [Datenverschlüsselung](Datenverschl%C3%BCsselung.md), [HTTPS & Eigene Domain](HTTPS%20%26%20Eigene%20Domain.md)
 - **Tag 4 – Zuhause anstecken & fertig:**
   [Zuhause einrichten (Heim-IP)](Zuhause%20einrichten%20%28Heim-IP%29.md) · Eigene Doku in [Mein Homelab](Mein%20Homelab.md) abschließen
 
@@ -47,7 +47,7 @@ Unabhängig davon gilt immer: **niemals echte Passwörter, Private Keys oder Enc
 
 ## Hinweis zur Erstellung (KI-Nutzung)
 
-Kurskonzept, Struktur, Themenauswahl und Praxistipps stammen von der Kursleitung. Signifikante teile der Texte, Übersichten und Beispiel-Vorlagen in diesem Repository wurden mit KI-Unterstützung erstellt bzw. ausformuliert und anschließend geprüft und angepasst.
+Kurskonzept, Struktur, Themenauswahl und Praxistipps stammen von der Kursleitung. Signifikante Teile der Texte, Übersichten und Beispiel-Vorlagen in diesem Repository wurden mit KI-Unterstützung erstellt bzw. ausformuliert und anschließend geprüft und angepasst.
 
 ## Lizenz
 

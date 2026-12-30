@@ -5,6 +5,10 @@ aliases:
   - Passwortmanager
 tags:
 ---
+## Links
+- Projekt: https://github.com/dani-garcia/vaultwarden
+- Docker Getting Started: https://github.com/dani-garcia/vaultwarden/wiki/Using-Docker-Compose
+
 ## Was ist Vaultwarden
 - Extrem sparsamer, in Rust geschriebener Open-Source-Server kompatibel mit allen offiziellen Bitwarden Apps und Browser-Extensions
 - Braucht kaum RAM (~30-50 MB) und ist in 2 Minuten gestartet
@@ -32,6 +36,7 @@ services:
 docker compose up -d
 tailscale serve --bg http://localhost:8080
 ```
+(Falls Port 443 auf derselben VM schon von [[Opencloud]] belegt ist, eigenen Port nutzen: tailscale serve --bg --https=8443 http://localhost:8080 – oder Sidecars / Reverse Proxy, siehe [[HTTPS & Eigene Domain]])
 2. Über eure Tailscale-HTTPS-URL euren Account anlegen
 3. Danach SIGNUPS_ALLOWED in der compose.yaml auf "false" ändern und docker compose up -d erneut ausführen (damit sich niemand Fremdes registrieren kann)
 

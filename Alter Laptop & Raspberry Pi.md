@@ -22,6 +22,6 @@ systemctl restart systemd-logind
 - LAN-Kabel nutzen (falls kein LAN-Port vorhanden: günstiger USB-zu-Ethernet-Adapter)
 
 ## Raspberry Pi als Homelab-Server
-- Achtung ARM-Prozessor: Standard-Proxmox VE läuft nur auf x86/x64 (PC/Laptop/Mini-PC), nicht offiziell auf dem Pi
+- Achtung ARM / Raspberry Pi: Proxmox VE unterstützt seit Version 9.2 zwar offiziell ARM64-Server (mit UEFI und ACPI), der Raspberry Pi wird aber weiter nicht offiziell unterstützt (nutzt Device Tree statt ACPI – inoffiziell lassen sich die Proxmox-ARM64-Pakete auf 64-Bit-Raspberry-Pi-OS nachinstallieren, dann laufen aber auch nur ARM64-VMs)
 - Bester Weg auf dem Pi: Raspberry Pi OS Lite (64-Bit) oder Debian direkt installieren -> darauf dann direkt [[Docker installieren]] und [[Tailscale Installieren]] (funktioniert fast genauso wie in unserer Docker-VM!)
 - Speicher-Tipp: Keine billige microSD-Karte für 24/7-Betrieb (sterben schnell durch viele Schreibvorgänge) -> lieber per USB-SSD booten

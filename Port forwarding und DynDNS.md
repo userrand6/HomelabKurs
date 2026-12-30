@@ -8,7 +8,7 @@ tags:
 next: "[[VM Template Aufsetzen]]"
 ---
 ## Port Forwarding (Portweiterleitung)
-- Durch NAT (siehe [[IP Addressen]]) blockt euer Router standardmäßig alle Verbindungen von außen ab
+- Durch NAT (siehe [[IP Adressen]]) blockt euer Router standardmäßig alle Verbindungen von außen ab
 - Mit Port Forwarding definiert ihr eine Ausnahme: Anfragen von außen auf Port X -> weiterleiten an internes Gerät Y auf Port Z
 - Beispiel: Internet auf öffentliche IP Port 443 -> Router leitet weiter an Server 192.168.1.50 Port 443
 - Sicherheit: Offene Ports werden im Internet innerhalb von Minuten von Bots gescannt -> niemals Proxmox (:8006), PBS (:8007) oder ungesichertes SSH direkt freigeben

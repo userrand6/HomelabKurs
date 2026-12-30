@@ -5,6 +5,10 @@ aliases:
   - Sync
 tags:
 ---
+## Links
+- Projekt: https://syncthing.net (GitHub: https://github.com/syncthing/syncthing)
+- Docker Getting Started: https://github.com/syncthing/syncthing/blob/main/README-Docker.md
+
 ## Was ist Syncthing
 - Open-Source Peer-to-Peer-Dateisynchronisation: hält Ordner direkt zwischen Laptop, Handy und eurem Server synchron – ohne Cloud-Anbieter
 - Extrem praktisch z. B. für euren Obsidian-Vault, Uni-Unterlagen oder Fotos
@@ -35,7 +39,7 @@ services:
 ```
 
 1. Starten mit docker compose up -d
-2. Web-UI im Browser öffnen: http://DOCKER-IP:8384 (oder per tailscale serve --bg http://localhost:8384)
+2. Web-UI im Browser öffnen: http://DOCKER-IP:8384 (oder per tailscale serve --bg --https=8445 http://localhost:8384, falls Port 443 auf der VM schon von OpenCloud belegt ist – siehe [[HTTPS & Eigene Domain]])
 3. Direkt in der Web-UI unter Actions -> Settings -> GUI einen Usernamen und ein Passwort setzen
 4. Syncthing auf Laptop / Handy installieren (Android: Syncthing-Fork, iOS: Möbius Sync, Mac/Win/Linux: syncthing.net)
 5. Geräte per Geräte-ID (QR-Code) koppeln und den gewünschten Ordner freigeben

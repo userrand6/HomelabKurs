@@ -10,7 +10,7 @@ tags:
 Netzwerkgrundlagen fürs Heimnetz und sicherer Fernzugriff aufs Homelab.
 
 ## Konzepte
-- [[IP Addressen]]
+- [[IP Adressen]]
 - [[Port forwarding und DynDNS]]
 - [[IPv6]]
 

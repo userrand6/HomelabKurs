@@ -22,45 +22,37 @@ tags:
 
 ## Batch 2: Freies Arbeiten, Tag 4 & Hardening (bitte prüfen)
 ### Neu erstellt
-- [ ] [[Zuhause einrichten (Heim-IP)]] - Tag-4-Anleitung für Heimnetz-Umzug (interfaces, hosts, DHCP-Reservierung, Tailscale-Route)
-- [ ] [[HTTPS & Eigene Domain]] - Stufe 1 (tailscale serve / Sidecars) & Stufe 2 (eigene Domain + DNS-01)
-- [ ] [[Uptime Kuma & Updates]] - Monitoring-Compose, Diun, unattended-upgrades, CVEs
-- [ ] [[Heimserver Hardening]] - Keine offenen Ports, SSH härten, unattended-upgrades, UFW, 2FA, lokale Docker-Ports
-- [ ] [[Freies Arbeiten]] - Projekt-Menü (Quick Wins, Alltags-Apps, Fortgeschritten)
-- [ ] [[Immich]] - Google-Fotos-Ersatz mit Docker Compose
-- [ ] [[Paperless-ngx]] - Digitales Dokumentenarchiv mit OCR
-- [ ] [[Vaultwarden]] - Bitwarden-Passwortmanager (HTTPS + SIGNUPS_ALLOWED schließen)
-- [ ] [[AdGuard Home]] - Werbeblocker + lokales DNS (inkl. Kurzvergleich Pi-hole)
-- [ ] [[Homepage]] - Homelab-Startseite / Dashboard
-- [ ] [[Syncthing]] - P2P-Dateisync mit Docker Compose, Sync-ist-kein-Backup-Hinweis & Praxis-Tipps
-- [ ] [[Lokale LLMs]] - Lokale KI (Hinweis auf Tempo, Qwen 3.5 auf CPU/8 GB RAM, Qwen4 + Strata, Ollama + Open WebUI)
-- [ ] [[Datenverschlüsselung]] - Pro/Contra (inkl. Datenverlust & Drive RMA), Single-PVE ZFS Encryption, TrueNAS NFS Shares, Datenleck-Warnungen (Swap etc.), Stichwortliste weiterer Optionen
-- [ ] [[README]] - GitHub-Startseite mit Schnellstart, Kurs-Überblick, allen Links, KI-Hinweis und Lizenz (CC BY-SA 4.0, neue LICENSE-Datei)
-- [ ] [[TrueNAS]] - Ausblick TrueNAS Scale vs Proxmox
-- [ ] [[Alter Laptop & Raspberry Pi]] - LidSwitch, Akku-Ladelimit, ARM / USB-SSD Hinweis
-- [ ] [[Weitere Selfhosted Tools]] - Übersichtstabelle inkl. Seafile, Home Assistant, Nextcloud, Jellyfin u. v. m.
-- [ ] [[Kursleiter ToDo]] - Kursleiter-Vorbereitung (Offline-Datenspende für LTE-Router, Hardware, IP-Plan, Dry-Run, Repo-Cleanup)
+- [x] [[Zuhause einrichten (Heim-IP)]] - Tag-4-Anleitung für Heimnetz-Umzug (interfaces, hosts, DHCP-Reservierung, Tailscale-Route)
+- [x] [[HTTPS & Eigene Domain]] - Stufe 1 (tailscale serve / Sidecars) & Stufe 2 (eigene Domain + DNS-01)
+- [x] [[Uptime Kuma & Updates]] - Monitoring-Compose, Watchtower-Fork / WUD / Dockge Enhanced, unattended-upgrades, CVEs
+- [x] [[Heimserver Hardening]] - Keine offenen Ports, SSH härten, unattended-upgrades, UFW, 2FA, lokale Docker-Ports
+- [x] [[Freies Arbeiten]] - Projekt-Menü (Quick Wins, Alltags-Apps, Fortgeschritten)
+- [x] [[Immich]] - Google-Fotos-Ersatz mit Docker Compose
+- [x] [[Paperless-ngx]] - Digitales Dokumentenarchiv mit OCR
+- [x] [[Vaultwarden]] - Bitwarden-Passwortmanager (HTTPS + SIGNUPS_ALLOWED schließen)
+- [x] [[Syncthing]] - P2P-Dateisync mit Docker Compose, Sync-ist-kein-Backup-Hinweis & Praxis-Tipps
+- [x] [[Lokale LLMs]] - Lokale KI (Hinweis auf Tempo, Qwen 3.5 auf CPU/8 GB RAM, Qwen4 + Strata, Ollama + Open WebUI)
+- [x] [[Datenverschlüsselung]] - Pro/Contra (inkl. Datenverlust & Drive RMA), Single-PVE ZFS Encryption, TrueNAS NFS Shares, Datenleck-Warnungen (Swap etc.), Stichwortliste weiterer Optionen
+- [x] [[README]] - GitHub-Startseite mit Schnellstart, Kurs-Überblick, allen Links, KI-Hinweis und Lizenz (CC BY-SA 4.0, neue LICENSE-Datei)
+- [x] [[Nested PVE Template]] - Anleitung für isolierte Nested-PVE-Templates (Phase A Prep-Netz vs Phase B isoliert, UUID-Handling, init-student.sh)
+- [x] [[TrueNAS]] - Ausblick TrueNAS Scale vs Proxmox
+- [x] [[Weitere Selfhosted Tools]] - Übersichtstabelle inkl. Seafile, Home Assistant, Nextcloud, Jellyfin u. v. m.
+- [ ] [[AdGuard Home & Pi-hole]] - Werbeblocker + lokales DNS (Vergleich AdGuard Home vs Pi-hole v6, beide Compose-Blocks & Links)
+- [ ] [[Homepage]] - Homelab-Startseite / Dashboard (inkl. Links)
+- [ ] [[Home Assistant]] - Smart Home (HAOS-VM auf Proxmox vs Docker Compose, Links & Zigbee/Tailscale-Tipps)
+- [ ] [[Alter Laptop & Raspberry Pi]] - LidSwitch, Akku-Ladelimit, Proxmox VE 9.2 ARM64 vs Raspberry Pi Device Tree, USB-SSD
+- [ ] [[Kursleiter ToDo]] - Kursleiter-Vorbereitung (Offline-Datenspende, Hardware, IP-Plan, Nested PVE Template, Dry-Run, Repo-Cleanup)
 
-### Bearbeitet / Verlinkt
-- [ ] [[Opencloud]] - OpenCloud vs Nextcloud ergänzt
-- [ ] [[Hardware]] - Alter Laptop & Raspberry Pi + TrueNAS verlinkt
-- [ ] [[Docker]] - Alle neuen App- und Übersichtsseiten verlinkt
-- [ ] [[Netzwerk]] - HTTPS & Eigene Domain + Zuhause einrichten verlinkt
-- [ ] [[Sicherheit]] - Heimserver Hardening, Uptime Kuma & Updates + Datenverschlüsselung verlinkt
-- [ ] [[Kursplan]] - Freies Arbeiten, TrueNAS und Zuhause einrichten (Heim-IP) verlinkt
-- [ ] [[IPv6]] - Abschnitt zu täglich wechselndem IPv6-Präfix & Umgang damit ergänzt
-- [ ] [[TrueNAS]] - NFS Shares Abschnitt (für Proxmox & verschlüsselte Datasets) ergänzt
-- [ ] [[Storage]] - Datenverschlüsselung verlinkt
-- [ ] [[File System Backup]] - Abschnitt zu Drive-Image-Backups (Time Machine, Windows/Linux-Alternativen, Pro/Contra) ergänzt
-- [ ] [[Docker installieren]] - Auf offizielles Debian apt-Repo (docker.sources + GPG-Key) statt get.docker.com umgestellt
-- [ ] [[Docker Cheat Sheet]] - Speicherorte, --force-recreate, Volumes/Netzwerke, Prune-Warnung, RAM-Limits & Dockge ergänzt
-- [ ] [[Opencloud]] - MVP compose.yaml (mit PROXY_TLS=false für tailscale serve) + .env ergänzt
-- [ ] [[Paperless-ngx]] - MVP compose.yaml (SQLite + Redis) + .env ergänzt
-- [ ] [[Immich]] - MVP .env Beispiel ergänzt
-- [ ] [[Uptime Kuma & Updates]] - PVE/PBS Failure Alerts (SMART, ZFS, Backups, ntfy, externer Ping) und Unattended-Updates-Strategie ergänzt
+### Noch offen: Bearbeitet / Verlinkt (dedupliziert)
+- [x] [[Opencloud]] - OpenCloud vs Nextcloud, MVP compose.yaml (PROXY_TLS=false für tailscale serve) + .env & Links ergänzt
+- [x] [[Docker installieren]] - Auf offizielles Debian apt-Repo (docker.sources + GPG-Key) statt get.docker.com umgestellt
+- [x] [[Docker Cheat Sheet]] - Speicherorte, --force-recreate, Volumes/Netzwerke, Prune-Warnung, RAM-Limits & Dockge ergänzt
+- [x] [[IPv6]] - Abschnitt zu täglich wechselndem IPv6-Präfix & Umgang damit ergänzt
+- [ ] [[File System Backup]] - Abschnitt zu Drive-Image-Backups (Time Machine, Windows/Linux-Alternativen, Pro/Contra), Syncthing-Hinweis & next: [[TrueNAS]] ergänzt
 - [ ] [[PBS Erstes Backup]] - Abschnitt Failure Alerts & Verify-Jobs ergänzt
 - [ ] [[RAID und ZFS]] - Hinweis auf SMART-/ZFS-Failure-Alerts ergänzt
 - [ ] [[VM Template Aufsetzen]] - unattended-upgrades direkt in Cloud-Init packages aufgenommen
-- [ ] [[Heimserver Hardening]] - Hinweis zu 50unattended-upgrades und manuellem PVE/PBS-Update ergänzt
-- [ ] [[Mein Homelab]] - Checkboxes für Failure Alerts und Unattended-Upgrades ergänzt
+- [ ] [[Mein Homelab]] - Checkboxes für Failure Alerts & Unattended-Upgrades sowie monatliche Update-Checkliste ergänzt
 - [ ] [[Obsidian Installieren]] - Linux-Installationsbefehle (Flatpak, Arch, AppImage/.deb) ergänzt
+- [ ] Nur neue Links in MOCs & Kursplan: [[Hardware]], [[Docker]], [[Netzwerk]], [[Sicherheit]], [[Storage]], [[Kursplan]]
+- [ ] Bereinigt (tailscale serve Port-Hinweis, Nested-PVE-Hinweise, TBD/Duplikate, IP Addressen -> IP Adressen, next:-Kette & Tippfehler): [[Opencloud]], [[Vaultwarden]], [[Immich]], [[Paperless-ngx]], [[Syncthing]], [[HTTPS & Eigene Domain]], [[Tailscale Cheat Sheet]], [[Tailscale Installieren]], [[Proxmox PVE installieren]], [[Kursplan]], [[Übersicht]], [[Weitere Selfhosted Tools]], [[Sicherheit]], [[Virtualisierung und PVE Basics]], [[Vorstellung]], [[Uptime Kuma & Updates]], [[IP Adressen]], [[Homepage]], [[README]]

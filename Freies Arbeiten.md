@@ -18,9 +18,11 @@ tags:
 - [[Syncthing]] - Ordner direkt zwischen Laptop, Handy und Server synchronisieren (z. B. Obsidian-Vault)
 
 ## Alltags-Apps (30-60 Min)
+- [[Opencloud]] - eigene Cloud
 - [[Immich]] - eigener Google-Fotos-Ersatz mit Handy-Auto-Backup
 - [[Paperless-ngx]] - Briefe & PDFs scannen mit automatischer Volltextsuche (OCR)
-- [[AdGuard Home]] - netzwerkweiter Werbeblocker + lokales DNS
+- [[AdGuard Home & Pi-hole]] - netzwerkweiter Werbeblocker + lokales DNS
+- [[Home Assistant]] - lokales Smart Home (am besten als eigene HAOS-VM auf Proxmox)
 
 ## Fortgeschritten
 - [[HTTPS & Eigene Domain]] - eigene Domain oder Tailscale-Sidecars für HTTPS pro Dienst

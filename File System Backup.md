@@ -6,7 +6,7 @@ aliases:
   - borg
   - rsync
 tags:
-next: "[[HexOS]]"
+next: "[[TrueNAS]]"
 ---
 ## Wann File System Backup 
 - Für PCs/ Laptops etc, wenn man nicht zb [[Opencloud]] nutzt
@@ -16,7 +16,7 @@ next: "[[HexOS]]"
 - proxmox-backup-client: Sichert beliebige Linux-Ordner direkt in euren bestehenden PBS (dedupliziert & verschlüsselt)
 - restic oder borgbackup: Moderne, verschlüsselte, inkrementelle Backups -> ideal für Cloud-Ziele (z. B. Hetzner Storage Box, Backblaze B2) oder externe Platten
 - rsync: Klassisches Spiegeln von Ordnern auf eine USB-Platte oder einen zweiten Server (einfach, aber ohne eigene Versionierung/Verschlüsselung)
-- [[syncthing]]
+- [[Syncthing]] (Achtung: nur Dateisynchronisation, kein echtes Backup – gelöschte oder verschlüsselte Dateien werden mitsynchronisiert, siehe [[Syncthing]])
 
 ## Worauf achten
 - Regelmäßig testen, ob sich Dateien aus dem Backup wirklich entpacken und öffnen lassen

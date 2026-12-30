@@ -6,6 +6,10 @@ aliases:
   - OCR
 tags:
 ---
+## Links
+- Projekt: https://docs.paperless-ngx.com (GitHub: https://github.com/paperless-ngx/paperless-ngx)
+- Docker Getting Started: https://docs.paperless-ngx.com/setup/
+
 ## Was ist Paperless-ngx
 - Digitaler Aktenordner: Briefe, Rechnungen und Verträge per Handy abfotografieren oder PDF hochladen
 - Automatische Texterkennung (OCR) -> ihr findet jedes Dokument in Sekunden über Volltextsuche, Tags und Korrespondenten
@@ -60,7 +64,7 @@ services:
 ```bash
 docker compose up -d
 ```
-5. Im Browser auf Port 8000 öffnen (oder per tailscale serve --bg http://localhost:8000)
+5. Im Browser auf Port 8000 öffnen (oder per tailscale serve --bg --https=8444 http://localhost:8000, falls Port 443 auf der VM schon von OpenCloud belegt ist – siehe [[HTTPS & Eigene Domain]])
 
 ## Praxis-Tipps
 - Alles was ihr in den consume-Ordner werft, wird automatisch eingelesen und verschlagwortet

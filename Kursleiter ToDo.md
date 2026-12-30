@@ -59,8 +59,8 @@ python3 -m http.server 8000
 	- .161 bis .172 = Bereitgestellte VMs für Teilnehmer ohne eigene Hardware
 
 ## 4. Teilnehmer ohne eigene Hardware
-- [ ] Auf dem Kursleiter-PVE 4-6 Debian-13-VMs aus dem Template vorklonen (mit SSH, sudo, eigener IP aus .161-.172)
-- [ ] Zugangsdaten auf kleine Zettel vorbereiten (IP, User, Passwort)
+- [ ] Isolierte Nested-PVE-Template-VM auf dem 100-GB-Host aufsetzen und klonen (siehe [[Nested PVE Template]])
+- [ ] Pro Teilnehmer am Kurstag /root/init-student.sh ausführen und Tailscale-Login-Link öffnen lassen
 
 ## 5. Technischer Dry-Run vor dem Kurs
 - [ ] VM Template Skript ([[VM Template Aufsetzen]]) einmal auf einem frischen PVE komplett durchlaufen lassen
@@ -70,8 +70,8 @@ python3 -m http.server 8000
 
 ## 6. Vault vor dem Veröffentlichen aufräumen
 - [ ] In [[Obsidian Installieren]] die Stellen für Linux und Repo Klonen (inkl. ZIP-Download-Hinweis) ausfüllen
-- [ ] In [[Proxmox PVE installieren]] die eigene Bildschirm-TBD-Zeile entfernen
-- [ ] Next-Kette glätten: [[File System Backup]] -> [[TrueNAS]] (statt direkt HexOS) und [[Sicherheit]] -> [[Zuhause einrichten (Heim-IP)]]
-- [ ] Alte persönliche Dateien entfernen: Welcome.md, Untitled.md, Templates.md, DONT_USE_FOLDERS und alte Uni-Dateien in Templates/
+- [x] In [[Proxmox PVE installieren]] die eigene Bildschirm-TBD-Zeile entfernen
+- [x] Next-Kette glätten: [[File System Backup]] -> [[TrueNAS]] (statt direkt HexOS) und [[Sicherheit]] -> [[Zuhause einrichten (Heim-IP)]]
+- [ ] Alte Uni-Dateien in Templates/ aufräumen (Welcome.md, Untitled.md, Templates.md & DONT_USE_FOLDERS bereits entfernt)
 - [ ] [[Review]] abarbeiten und danach Review.md sowie diese Kursleiter ToDo.md aus dem Teilnehmer-Repo entfernen
 - [ ] Obsidian schließen und .obsidian/workspace.json löschen (falls Vault als ZIP verteilt wird); entscheiden ob templater-obsidian im Teilnehmer-Repo bleiben soll

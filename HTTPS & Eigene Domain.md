@@ -18,6 +18,7 @@ tags:
 tailscale serve --bg http://localhost:PORT
 ```
 - Vorteil: Gültiges Let's Encrypt Zertifikat in 10 Sekunden, kein offener Port, kostenlos
+- Achtung: Ein normaler tailscale serve Befehl belegt Port 443 der VM für genau einen Dienst -> für einen zweiten Dienst auf derselben VM einfach --https=8443 (usw.) ergänzen (z. B. tailscale serve --bg --https=8443 http://localhost:8080)
 - Für mehrere Docker-Dienste mit jeweils eigenem Namen (z. B. immich.tailnet.ts.net, vault.tailnet.ts.net): Tailscale als Docker-Sidecar-Container pro Stack nutzen
 
 ## Stufe 2: Eigene Domain (ca. 5-10 Euro pro Jahr)
@@ -26,4 +27,4 @@ tailscale serve --bg http://localhost:PORT
 - Trick für maximale Sicherheit ohne offene Router-Ports:
 	- DNS-Eintrag (A-Record) der Domain zeigt auf eure private Tailscale- oder Heimnetz-IP (z. B. *.home.meinedomain.de -> 100.x.x.x)
 	- Zertifikate per DNS-01 Challenge automatisch von Let's Encrypt holen (braucht nur einen API-Token beim DNS-Anbieter, keinen Port 80/443 von außen!)
-- Ergebnis: Schöne URLs wie fotos.home.meinedomain.de mit echtem HTTPS, aber trotzdem nur über euer Tailscale / Heimnetz erreichbar
+- Ergebnis: Schöne URLs wie fotos.meinedomain.de mit echtem HTTPS, aber trotzdem nur über euer Tailscale / Heimnetz erreichbar

@@ -13,6 +13,7 @@ tags:
 
 ## 1. Keine offenen Ports
 - Wichtigster Hebel überhaupt: PVE (:8006), PBS (:8007) und SSH (:22) niemals per Port-Forwarding direkt ins Internet stellen -> Zugriff nur über [[Tailscale Installieren]]
+- Router einstellungen prüfen: keine ports offen, UPnP deaktiviert?
 
 ## 2. SSH absichern (auf Debian-VMs)
 Erst machen, wenn euer normaler User mit sudo UND SSH-Key-Login getestet funktioniert (siehe [[SSH]]):
@@ -34,7 +35,8 @@ sudo dpkg-reconfigure -plow unattended-upgrades
 - Feineinstellung in /etc/apt/apt.conf.d/50unattended-upgrades (z. B. ob automatische Reboots nachts erlaubt sind oder manuell erfolgen)
 - Hinweis: Auf PVE und PBS selbst lieber keine blinden Auto-Updates, sondern per Notification erinnern lassen und manuell updaten (siehe [[Uptime Kuma & Updates]])
 
-## 4. Firewall (UFW auf Debian-VMs)
+## 4. Firewall (UFW auf Debian-VMs) 
+### Achtung: Das macht schnell mehr Kopfschmerzen als es hilft
 - Blockt eingehend alles außer dem, was ihr explizit erlaubt:
 ```bash
 sudo apt install -y ufw
@@ -45,7 +47,12 @@ sudo ufw allow in on tailscale0
 sudo ufw enable
 ```
 
-## 5. Proxmox & Docker Extras
-- Proxmox 2FA aktivieren: Datacenter -> Permissions -> Two Factor -> Add -> TOTP (Recovery Codes im Passwortmanager sichern!)
+## 5. Diverses
+- 2FA:
+	- Tailscale!!!!!
+	- Proxmox (macht keinen großen unterschied)
+- Verschiedene VLANs mit firewall dazwischen (Kann FritzBox nicht)
+- Smarthome geräte vorsichtig auswählen
 - Docker-Ports lokal binden: Wenn ein Dienst nur über tailscale serve oder Reverse Proxy läuft, in der compose.yaml 127.0.0.1:8080:8080 statt 8080:8080 nutzen
 - Fail2ban oder CrowdSec: sperrt IPs nach zu vielen Fehlversuchen – besonders sinnvoll falls ihr später doch Dienste öffentlich ins Internet stellt
+- 

@@ -5,6 +5,10 @@ aliases:
   - Fotos
 tags:
 ---
+## Links
+- Projekt: https://immich.app
+- Docker Getting Started: https://immich.app/docs/install/docker-compose
+
 ## Was ist Immich
 - Open-Source-Ersatz für Google Fotos / Apple Fotos
 - Handy-App (iOS & Android) lädt neue Fotos automatisch auf euren Server hoch
@@ -34,7 +38,7 @@ DB_DATABASE_NAME=immich
 ```bash
 docker compose up -d
 ```
-4. Im Browser auf http://DOCKER-IP:2283 (oder per tailscale serve --bg http://localhost:2283) den Admin-Account anlegen
+4. Im Browser auf http://DOCKER-IP:2283 (oder per tailscale serve --bg --https=8443 http://localhost:2283, falls Port 443 auf der VM schon von OpenCloud belegt ist – siehe [[HTTPS & Eigene Domain]]) den Admin-Account anlegen
 5. Immich App am Handy installieren -> Server-URL eintragen -> Auto-Backup aktivieren
 
 ## Backup-Hinweis

@@ -6,6 +6,10 @@ aliases:
 tags:
 next: "[[PBS Erstes Backup]]"
 ---
+## Links
+- Projekt: https://opencloud.eu
+- Docker Getting Started: https://docs.opencloud.eu/admin/getting-started/container/docker-compose/ (Compose-Repo: https://github.com/opencloud-eu/opencloud-compose)
+
 ## Was ist OpenCloud
 - Moderne, sehr schnelle Open-Source-Cloud für Dateien, Teilen und Synchronisation (Nachfolger von ownCloud Infinite Scale, in Go geschrieben)
 - Braucht deutlich weniger RAM und Wartung als Nextcloud -> ideal fürs Homelab
@@ -63,6 +67,8 @@ Viele Cloud-Apps und Mobile-Clients verlangen echtes HTTPS. Auf der Docker-VM (m
 tailscale serve --bg http://localhost:9200
 ```
 (Port ggf. an eure compose.yaml anpassen) -> danach mit gültigem Zertifikat unter https://docker.euer-tailnet.ts.net erreichbar.
+
+Achtung: tailscale serve belegt pro VM standardmäßig Port 443 für genau einen Dienst. Wenn auf derselben Docker-VM ein zweiter Dienst HTTPS braucht, entweder einen eigenen Port nutzen (z. B. tailscale serve --bg --https=8443 http://localhost:8080) oder Tailscale-Sidecars / Reverse Proxy einrichten (siehe [[HTTPS & Eigene Domain]]).
 
 ## Nach dem Setup
 - URL, Port und Datenpfad direkt in [[Mein Homelab]] eintragen

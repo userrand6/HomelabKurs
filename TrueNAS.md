@@ -18,6 +18,7 @@ next: "[[HexOS]]"
 ## Nachteile
 - Etwas steilere Lernkurve als ein Fertig-NAS
 - Als reiner VM-Hypervisor weniger stark als Proxmox VE
+- Backups komplizierter
 
 ## TrueNAS vs Proxmox
 - Fokus auf VMs, Docker, Ausprobieren -> Proxmox (unser Kurs-Setup)

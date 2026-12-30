@@ -16,10 +16,11 @@ Containerisierung mit Docker und Bereitstellung von Self-Hosting-Diensten über 
 - [[Immich]]
 - [[Paperless-ngx]]
 - [[Vaultwarden]]
-- [[AdGuard Home]]
+- [[AdGuard Home & Pi-hole]]
 - [[Homepage]]
 - [[Syncthing]]
 - [[Lokale LLMs]]
+- [[Home Assistant]]
 - [[Weitere Selfhosted Tools]]
 - [[Docker Cheat Sheet]]
 

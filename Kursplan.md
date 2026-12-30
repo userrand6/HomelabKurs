@@ -13,18 +13,18 @@ tags:
 		 - [[Vorstellung]]
 		 - [[Obsidian Installieren]]
 		 - [[Proxmox PVE installieren]], demonstrieren
-			 - Keine eig HW: In gruppe arbeiten
+			 - Ohne eigene HW: eigene bereitgestellte Nested-PVE-VM nutzen
 			 - 10 Min blöcke
 				 - [[Virtualisierung und PVE Basics]]
 				 - [[RAID und ZFS]]
 	 - Nachmittag:
 		 - [[PBS VM installieren]]
-			 - Keine Eigene HW: Gruppenarbeit
+			 - Ohne eigene HW: identisch auf eurer Nested-PVE-VM
 			 - 10 Min Blöcke
 				 - [[321 Backup Strategie]]
-				 - [[IP Addressen]]
+				 - [[IP Adressen]]
 		 - [[Tailscale Installieren]]
-			 - Keine Eigene HW: Auf bereitgesteller VM installieren
+			 - Ohne eigene HW: schon auf eurer Nested-PVE-VM vorbereitet (nur Einstellungen & HTTPS prüfen)
 			 - 10 min
 				 - [[Port forwarding und DynDNS]]
  - Tag 2
@@ -42,9 +42,8 @@ tags:
 		 - PBS Mach mal was kaputt/ Rollback
 		 - Mit vorgegebenen Compose Files dienste aufsetzen
 		 - Übriggebliebenes Troubleshooten
-		 - Optionnal 10 min
+		 - Optional 10 min
 			 - [[IPv6]]
-			 - [[Port forwarding und DynDNS]]
 - Tag 3 
 	 - [[Offsite Backup]]
 	 - [[File System Backup]]
