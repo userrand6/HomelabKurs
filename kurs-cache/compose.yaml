@@ -1,0 +1,34 @@
+services:
+  apt-cacher:
+    build: ./apt-cacher
+    container_name: kurs-apt-cacher
+    restart: unless-stopped
+    ports:
+      - "3142:3142"
+    volumes:
+      - ./data/apt:/var/cache/apt-cacher-ng
+
+  docker-proxy:
+    image: rpardini/docker-registry-proxy:0.6.5
+    container_name: kurs-docker-proxy
+    restart: unless-stopped
+    ports:
+      - "3128:3128"
+    environment:
+      ENABLE_MANIFEST_CACHE: "true"
+      REGISTRIES: "docker.io ghcr.io lscr.io quay.io registry.k8s.io"
+      AUTH_REGISTRIES: "${AUTH_REGISTRIES:-}"
+    volumes:
+      - ./data/docker-cache:/docker_mirror_cache
+      - ./data/docker-ca:/ca
+
+  scripts:
+    build: ./scripts-server
+    container_name: kurs-cache-scripts
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    environment:
+      CACHE_HOST: "${CACHE_HOST:?Bitte CACHE_HOST in .env setzen}"
+    volumes:
+      - ./files:/srv/www/files:ro

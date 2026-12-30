@@ -52,8 +52,9 @@ Danach einmal ausloggen und wieder per SSH einloggen.
 4. Prüfen ob alles läuft:
 ```bash
 sudo systemctl status docker
-docker compose version
-docker run --rm hello-world
+sudo docker compose version
+sudo docker run --rm hello-world
+exit
 ```
 
 ## Ordnung halten

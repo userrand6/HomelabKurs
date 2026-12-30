@@ -35,7 +35,7 @@ docker load -i opencloud-images.tar
 cd /pfad/zur/datenspende
 python3 -m http.server 8000
 ```
-- [ ] Optional (riesige LTE-Ersparnis): apt-cacher-ng auf dem Kursleiter-Server einrichten, damit PVE/PBS/Debian-Updates nur einmal über LTE geladen werden
+- [ ] Fertigen Multi-Arch-Cache (APT + Docker + ghcr.io + ISO-Server) auf dem Pi 10.0.2.10 unter kurs-cache/ starten und vorab befüllen (siehe [[Kurs Cache]])
 
 ## 2. Netzwerk, Hardware & Kabel einpacken
 - [ ] LTE-Router + SIM mit reichlich Datenvolumen / Unlimited-Daypass (vorher prüfen ob Client Isolation AUS ist!)
@@ -68,10 +68,4 @@ python3 -m http.server 8000
 - [ ] Compose-Files für [[Immich]], [[Paperless-ngx]], [[Vaultwarden]] und [[Uptime Kuma & Updates]] einmal testen und Images per docker save sichern
 - [ ] Einmal [[PBS Erstes Backup]] + File Restore + Full Restore durchspielen
 
-## 6. Vault vor dem Veröffentlichen aufräumen
-- [ ] In [[Obsidian Installieren]] die Stellen für Linux und Repo Klonen (inkl. ZIP-Download-Hinweis) ausfüllen
-- [x] In [[Proxmox PVE installieren]] die eigene Bildschirm-TBD-Zeile entfernen
-- [x] Next-Kette glätten: [[File System Backup]] -> [[TrueNAS]] (statt direkt HexOS) und [[Sicherheit]] -> [[Zuhause einrichten (Heim-IP)]]
-- [ ] Alte Uni-Dateien in Templates/ aufräumen (Welcome.md, Untitled.md, Templates.md & DONT_USE_FOLDERS bereits entfernt)
-- [ ] [[Review]] abarbeiten und danach Review.md sowie diese Kursleiter ToDo.md aus dem Teilnehmer-Repo entfernen
-- [ ] Obsidian schließen und .obsidian/workspace.json löschen (falls Vault als ZIP verteilt wird); entscheiden ob templater-obsidian im Teilnehmer-Repo bleiben soll
+

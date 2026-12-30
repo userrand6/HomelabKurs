@@ -20,6 +20,7 @@ Netzwerkgrundlagen fürs Heimnetz und sicherer Fernzugriff aufs Homelab.
 - [[Zuhause einrichten (Heim-IP)]]
 - [[SSH]]
 - [[Tailscale Cheat Sheet]]
+- [[Kurs Cache]]
 
 ## Siehe auch
 - [[Sicherheit]]

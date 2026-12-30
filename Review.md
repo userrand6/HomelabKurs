@@ -41,6 +41,7 @@ tags:
 - [ ] [[Homepage]] - Homelab-Startseite / Dashboard (inkl. Links)
 - [ ] [[Home Assistant]] - Smart Home (HAOS-VM auf Proxmox vs Docker Compose, Links & Zigbee/Tailscale-Tipps)
 - [ ] [[Alter Laptop & Raspberry Pi]] - LidSwitch, Akku-Ladelimit, Proxmox VE 9.2 ARM64 vs Raspberry Pi Device Tree, USB-SSD
+- [ ] [[Kurs Cache]] - Nutzung & Entfernen (Tag 4), Pi-Setup (10.0.2.10) und Cache-Vorwärmen (ISOs, APT, Docker/ghcr.io)
 - [ ] [[Kursleiter ToDo]] - Kursleiter-Vorbereitung (Offline-Datenspende, Hardware, IP-Plan, Nested PVE Template, Dry-Run, Repo-Cleanup)
 
 ### Noch offen: Bearbeitet / Verlinkt (dedupliziert)

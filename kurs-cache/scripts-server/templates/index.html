@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <title>Kurs-Cache (APT &amp; Docker)</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 780px; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; color: #1e293b; }
+    h1 { margin-bottom: 0.25rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.15rem; }
+    pre { background: #0f172a; color: #e2e8f0; padding: 0.85rem 1rem; border-radius: 6px; overflow-x: auto; }
+    a { color: #2563eb; }
+    .note { background: #eff6ff; border-left: 4px solid #2563eb; padding: 0.75rem 1rem; border-radius: 4px; margin-top: 1.25rem; }
+  </style>
+</head>
+<body>
+  <h1>Kurs-Cache (__CACHE_HOST__)</h1>
+  <p>Lokaler Cache für APT (PVE, PBS, Debian), Docker Hub und <code>ghcr.io</code>.</p>
+
+  <h2>1. APT-Cache auf Proxmox VE / PBS (als root)</h2>
+  <pre>curl -fsSL http://__CACHE_HOST__:8080/apt.sh | bash</pre>
+
+  <h2>2. APT-Cache in Debian-VMs (mit sudo)</h2>
+  <pre>curl -fsSL http://__CACHE_HOST__:8080/apt.sh | sudo bash</pre>
+
+  <h2>3. Docker- &amp; ghcr.io-Cache in der Docker-VM (nach Docker-Install)</h2>
+  <pre>curl -fsSL http://__CACHE_HOST__:8080/docker.sh | sudo bash</pre>
+
+  <h2>4. Tag 4: Alles sauber entfernen (inkl. Kurs-CA-Zertifikat)</h2>
+  <pre>sudo kurs-cache-off   # auf PVE/PBS ohne sudo: kurs-cache-off</pre>
+
+  <div class="note">
+    Beide Caches haben einen automatischen Fallback: Ist <code>__CACHE_HOST__</code> zuhause nicht erreichbar, laden APT und Docker (nach Neustart) automatisch wieder direkt aus dem Internet. Trotzdem an Tag 4 <code>kurs-cache-off</code> ausführen, damit das Kurs-CA-Zertifikat entfernt wird.
+  </div>
+
+  <h2>Links</h2>
+  <ul>
+    <li><a href="/files/">Datenspende / ISOs (/files/)</a> – Links einfach kopieren und in Proxmox unter <code>Download from URL</code> oder per <code>wget</code> nutzen (z. B. PBS-ISO, Debian 13 Cloud Image).</li>
+    <li><a href="http://__CACHE_HOST__:3142/acng-report.html">APT-Cache Status (apt-cacher-ng)</a></li>
+  </ul>
+</body>
+</html>

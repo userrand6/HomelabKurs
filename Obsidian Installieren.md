@@ -33,6 +33,9 @@ oder Installer von https://obsidian.md/download
 
 # Dieses Repo Klonen
 https://github.com/userrand6/HomelabKurs.git
+```
+git clone https://github.com/userrand6/HomelabKurs.git
+```
 
 
 
