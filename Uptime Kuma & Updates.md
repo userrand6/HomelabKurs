@@ -27,11 +27,11 @@ tags:
 - Benachrichtigt euch per Mail, Telegram, Discord oder ntfy wenn ein Dienst ausfällt oder ein Zertifikat abläuft
 - Wichtig: Wenn Uptime Kuma auf demselben Server läuft und der ganze Server stirbt, kommt kein Alert -> für komplette Server-Ausfälle optional einen externen Ping nutzen (z. B. Healthchecks.io oder UptimeRobot)
 
-Minimal-Setup (~/docker/uptime-kuma/compose.yaml):
+Minimal-Setup (`mkdir -p /opt/stacks/uptime-kuma && cd /opt/stacks/uptime-kuma`, Datei `/opt/stacks/uptime-kuma/compose.yaml`):
 ```yaml
 services:
   uptime-kuma:
-    image: louislam/uptime-kuma:1
+    image: louislam/uptime-kuma
     restart: unless-stopped
     ports:
       - "3001:3001"

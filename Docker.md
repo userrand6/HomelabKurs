@@ -21,6 +21,7 @@ Containerisierung mit Docker und Bereitstellung von Self-Hosting-Diensten über 
 - [[Syncthing]]
 - [[Lokale LLMs]]
 - [[Home Assistant]]
+- [[Jellyfin]]
 - [[Weitere Selfhosted Tools]]
 - [[Docker Cheat Sheet]]
 

@@ -8,7 +8,11 @@ aliases:
 tags:
   - orga
 ---
-Hinweis: Diese Datei vor dem Veröffentlichen des Teilnehmer-Repos entfernen oder privat halten.
+Obsidian installieren links auf filseserver ändern
+Proxmox notifications adden
+PBS offsite Least Privilege
+PBS local download url ergänzen
+
 
 ## 1. Offline-Datenspende vorbereiten (LTE-Router schützen!)
 - [ ] 4-6 USB-Sticks fertig mit Proxmox VE ISO flashen (spart 12x 1,5 GB Download + Rufus-Probleme)

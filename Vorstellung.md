@@ -7,9 +7,10 @@ aliases:
 tags:
 next: "[[Obsidian Installieren]]"
 ---
-## Wer bist du
-## Warum hast du den Kurs gewählt
+## Wer bist du?
+## Warum hast du den Kurs gewählt?
 ## Wünsche?
+## Was hast du an Hardware dabei?
 
 # Grundlegende idee von dem Kurs:
 - Haben extrem viel für die Kurze Zeit vor
@@ -32,8 +33,4 @@ next: "[[Obsidian Installieren]]"
 ## Alle Mal aufstellen nach vorwissen, Sitzordnung 2er Teams nicht durchmischt, Teams mit viel Erfahrung bitte neben Teams mit weniger setzen
 
 
-
-
-
-# Next
 # [[Kursplan]] Vorstellen, dann Obsidian installieren

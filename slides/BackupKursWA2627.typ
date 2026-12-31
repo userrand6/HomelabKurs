@@ -424,7 +424,7 @@
   keywords: (
     ("compose.yaml", "Image · Ports · Volumes"),
     (".env", "Passwörter getrennt"),
-    ("Ordnung", "~/docker/<app>/"),
+    ("Ordnung", "/opt/stacks/<app>/"),
     ("Update", "pull && up -d"),
   ),
 )
@@ -457,14 +457,14 @@
   doc: "Opencloud",
   next: "Warum PBS so schnell ist",
   bullets: (
-    [*Ordner:* `~/docker/opencloud/` mit `config` & `data`.],
+    [*Ordner:* `/opt/stacks/opencloud/` mit `config` & `data`.],
     [*Config:* `.env` (starkes Passwort) + `compose.yaml`.],
     [*Start:* `docker compose up -d` & Logs prüfen (`admin`).],
     [*HTTPS:* `tailscale serve --bg http://localhost:9200` + Doku.],
   ),
   cheatsheet-doc: "Docker Cheat Sheet",
   cheatsheet: (
-    ("mkdir -p ~/docker/opencloud/{config,data}", "Ordner anlegen"),
+    ("mkdir -p /opt/stacks/opencloud/{config,data}", "Ordner anlegen"),
     ("docker compose up -d", "OpenCloud starten"),
     ("tailscale serve --bg http://localhost:9200", "HTTPS via Tailscale"),
     ("docker compose ps  |  docker compose down", "Status / stoppen"),

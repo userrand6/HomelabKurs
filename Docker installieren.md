@@ -16,6 +16,11 @@ next: "[[Opencloud]]"
 ## Docker in der Debian-VM installieren
 Voraussetzung: Neue VM aus dem Template ([[VM Template Aufsetzen]]) geklont und per [[SSH]] verbunden.
 
+0. Im Kurs (nur eigene Hardware im Kurs-LAN – Nested-PVE-VMs überspringen): APT-Cache aktivieren (siehe [[Kurs Cache]]):
+```bash
+curl -fsSL http://10.0.2.10:8080/apt.sh | sudo bash
+```
+
 1. Offizielles Docker apt-Repository und GPG-Key hinzufügen:
 ```bash
 # Add Docker's official GPG key:
@@ -43,6 +48,11 @@ sudo apt update
 sudo apt install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin
 ```
 
+Im Kurs (nur eigene Hardware im Kurs-LAN – Nested-PVE-VMs überspringen): Docker- & ghcr.io-Cache aktivieren (muss direkt nach Schritt 2 laufen, damit docker.service schon existiert; an Tag 4 mit sudo kurs-cache-off wieder entfernen):
+```bash
+curl -fsSL http://10.0.2.10:8080/docker.sh | sudo bash
+```
+
 3. Eigenen User zur docker-Gruppe hinzufügen (damit ihr kein sudo vor jedem docker-Befehl braucht):
 ```bash
 sudo usermod -aG docker $USER
@@ -51,12 +61,17 @@ Danach einmal ausloggen und wieder per SSH einloggen.
 
 4. Prüfen ob alles läuft:
 ```bash
-sudo systemctl status docker
 sudo docker compose version
 sudo docker run --rm hello-world
-exit
+exit # Damit danach docker ohne sudo nutzbar ist einfach neu verbinden
 ```
 
 ## Ordnung halten
-- Pro Dienst ein eigener Ordner, z. B. ~/docker/opencloud/ mit compose.yaml und .env
+- Alle Dienste legen wir unter /opt/stacks/<dienst>/ ab (Standard-Ordner, passt auch direkt zu Dockge)
+- Da /opt/stacks standardmäßig root gehört, einmalig mit sudo anlegen und eurem User übergeben (spart später sudo bei nano/mkdir und vermeidet Rechteprobleme bei Containern wie OpenCloud):
+```bash
+sudo mkdir -p /opt/stacks
+sudo chown $USER:$USER /opt/stacks
+```
+- Pro Dienst danach ein eigener Ordner, z. B. /opt/stacks/opencloud/ mit compose.yaml und .env
 - Wichtigste Befehle stehen im [[Docker Cheat Sheet]]

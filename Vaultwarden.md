@@ -17,7 +17,12 @@ tags:
 - Bitwarden Web-UI und Browser-Extensions verweigern ohne echtes HTTPS den Login -> ideal in Kombination mit tailscale serve (siehe [[HTTPS & Eigene Domain]])
 
 ## Mit Docker Compose installieren
-Datei ~/docker/vaultwarden/compose.yaml:
+Ordner anlegen:
+```bash
+mkdir -p /opt/stacks/vaultwarden
+cd /opt/stacks/vaultwarden
+```
+Datei /opt/stacks/vaultwarden/compose.yaml:
 ```yaml
 services:
   vaultwarden:
@@ -34,9 +39,9 @@ services:
 1. Starten und per HTTPS im Tailnet freigeben:
 ```bash
 docker compose up -d
-tailscale serve --bg http://localhost:8080
+sudo tailscale serve --bg http://localhost:8080
 ```
-(Falls Port 443 auf derselben VM schon von [[Opencloud]] belegt ist, eigenen Port nutzen: tailscale serve --bg --https=8443 http://localhost:8080 – oder Sidecars / Reverse Proxy, siehe [[HTTPS & Eigene Domain]])
+(Falls Port 443 auf derselben VM schon von [[Opencloud]] belegt ist: eigenen Port nutzen mit `sudo tailscale serve --bg --https=8443 http://localhost:8080`, oder per Tailscale Services eine eigene Subdomain mit `sudo tailscale serve --service=svc:vaultwarden --https=443 http://127.0.0.1:8080` – siehe [[HTTPS & Eigene Domain]])
 2. Über eure Tailscale-HTTPS-URL euren Account anlegen
 3. Danach SIGNUPS_ALLOWED in der compose.yaml auf "false" ändern und docker compose up -d erneut ausführen (damit sich niemand Fremdes registrieren kann)
 

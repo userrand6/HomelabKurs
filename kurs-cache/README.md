@@ -10,7 +10,7 @@ Selbstständiger Multi-Arch-Docker-Stack (ARM64 für Raspberry Pi 4/5 & x86_64) 
 Empfehlung: **USB-SSD** oder schnelle microSD mit mindestens **64 GB** freiem Speicher (Immich + OpenCloud + Paperless + APT-Pakete brauchen zusammen ca. 10–20 GB).
 
 ```bash
-cd kurs-cache
+cd ~/HomelabKurs/kurs-cache
 cp .env.example .env
 # In .env die statische LAN-IP des Pi eintragen (CACHE_HOST=...)
 nano .env
@@ -65,7 +65,9 @@ Die bereitgestellten Nested-PVE-VMs sitzen an einer Gigabit-Leitung und brauchen
 
 ## 6. Empfohlene ISOs & Dateien für `./files/`
 
-Alles in `./files/` erscheint automatisch unter `http://10.0.2.10:8080/files/` und kann in Proxmox direkt über **Download from URL** oder per `wget` gezogen werden:
+Alles in `./files/` erscheint automatisch unter `http://10.0.2.10:8080/files/` und kann in Proxmox direkt über **Download from URL** oder per `wget` gezogen werden.
+
+Tipp zum automatischen Herunterladen: `./pull-files.sh` (Pflichtdateien) bzw. `./pull-files.sh --all` (inkl. optionaler Tag-3-ISOs).
 
 - **Pflicht (spart am meisten LTE):**
   - Proxmox VE ISO (`proxmox-ve_*.iso`)

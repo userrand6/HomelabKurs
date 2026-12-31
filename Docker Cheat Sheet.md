@@ -33,7 +33,7 @@ tags:
 | docker info \| grep "Docker Root Dir" | Zeigt wo Docker selbst seine Daten speichert |
 
 ## Typische Speicherorte (Storage)
-- Eigene Stacks & Bind-Mounts: ~/docker/, /opt/stacks/ oder /mnt/docker-volumes (einen Ort aussuchen und konsequent bleiben)
+- Eigene Stacks & Bind-Mounts: /opt/stacks/ (Standard im Kurs & bei Dockge), ~/docker/ oder /mnt/docker-volumes (einen Ort aussuchen und konsequent bleiben)
 - /var/lib/docker/volumes: Standard-Speicherort für benannte Docker-Volumes
 - /var/run/docker.sock: Docker-Socket (brauchen Tools wie [[Homepage]] – möglichst nur lesend mit :ro einbinden)
 - Bind-Mounts brauchen immer absolute Pfade (kein ~ in docker run)

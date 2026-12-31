@@ -20,13 +20,17 @@ next: "[[PBS Erstes Backup]]"
 - Wer nur eine stabile Datei-Cloud will nimmt OpenCloud (oder Seafile); wer ein komplettes Google-Workspace-Paket will schaut sich später Nextcloud an
 
 ## Mit Docker Compose aufsetzen
-1. Ordner anlegen:
+1. Ordner anlegen (falls noch nicht geschehen, einmalig `sudo mkdir -p /opt/stacks && sudo chown $USER:$USER /opt/stacks` ausführen):
 ```bash
-mkdir -p ~/docker/opencloud/config ~/docker/opencloud/data
-cd ~/docker/opencloud
+mkdir -p /opt/stacks/opencloud/config /opt/stacks/opencloud/data
+cd /opt/stacks/opencloud
 ```
 
 2. Datei .env anlegen (URL und Admin-Passwort anpassen, Passwort im Passwortmanager sichern):
+```
+nano .env
+```
+
 ```env
 OC_URL=https://docker.euer-tailnet.ts.net
 IDM_ADMIN_PASSWORD=HIER-SICHERES-PASSWORT
@@ -59,16 +63,19 @@ services:
 docker compose up -d
 docker compose logs -f
 ```
-(Logs mit Strg+C beenden, die Container laufen weiter; Login ist admin + euer Passwort aus der .env)
+(Logs mit Strg+C beenden, die Container laufen weiter; Login ist admin + euer Passwort aus der .env. Hinweis: Die Meldung `Could not create config: config file already exists` bei späteren Neustarts ist harmlos und kommt von `opencloud init || true`.)
 
 ## HTTPS über Tailscale Serve
 Viele Cloud-Apps und Mobile-Clients verlangen echtes HTTPS. Auf der Docker-VM (mit installiertem [[Tailscale Installieren]]):
 ```bash
-tailscale serve --bg http://localhost:9200
+sudo tailscale serve --bg http://localhost:9200
 ```
 (Port ggf. an eure compose.yaml anpassen) -> danach mit gültigem Zertifikat unter https://docker.euer-tailnet.ts.net erreichbar.
 
-Achtung: tailscale serve belegt pro VM standardmäßig Port 443 für genau einen Dienst. Wenn auf derselben Docker-VM ein zweiter Dienst HTTPS braucht, entweder einen eigenen Port nutzen (z. B. tailscale serve --bg --https=8443 http://localhost:8080) oder Tailscale-Sidecars / Reverse Proxy einrichten (siehe [[HTTPS & Eigene Domain]]).
+Achtung: tailscale serve belegt pro VM standardmäßig Port 443 für genau einen Dienst. Wenn auf derselben Docker-VM mehrere Dienste HTTPS brauchen, habt ihr drei einfache Optionen (siehe [[HTTPS & Eigene Domain]]):
+- Eigener HTTPS-Port (z. B. `sudo tailscale serve --bg --https=8443 http://localhost:8080`)
+- Tailscale Services für eine eigene Subdomain pro Dienst (z. B. `sudo tailscale serve --service=svc:opencloud --https=443 http://127.0.0.1:9200` -> https://opencloud.euer-tailnet.ts.net, dann auch OC_URL entsprechend anpassen)
+- Tailscale-Sidecars oder Reverse Proxy mit eigener Domain
 
 ## Nach dem Setup
 - URL, Port und Datenpfad direkt in [[Mein Homelab]] eintragen

@@ -41,7 +41,9 @@ tags:
 - [ ] [[Homepage]] - Homelab-Startseite / Dashboard (inkl. Links)
 - [ ] [[Home Assistant]] - Smart Home (HAOS-VM auf Proxmox vs Docker Compose, Links & Zigbee/Tailscale-Tipps)
 - [ ] [[Alter Laptop & Raspberry Pi]] - LidSwitch, Akku-Ladelimit, Proxmox VE 9.2 ARM64 vs Raspberry Pi Device Tree, USB-SSD
-- [ ] [[Kurs Cache]] - Nutzung & Entfernen (Tag 4), Pi-Setup (10.0.2.10) und Cache-Vorwärmen (ISOs, APT, Docker/ghcr.io)
+- [ ] [[Jellyfin]] - Open-Source-Medienserver (Hardware-Encoding: nativer Jellyfin-LXC via community-scripts vs Docker Compose & Links)
+- [ ] [[VM in Proxmox erstellen]] - Schritt-für-Schritt-UI-Anleitung für Create VM (alle Standard-Felder & Nachbereitung)
+- [ ] [[Kurs Cache]] - Nutzung & Entfernen (Tag 4), Pi-Setup (10.0.2.10), ISO-Downloadbefehle (inkl. pull-files.sh) und Cache-Vorwärmen (APT, Docker/ghcr.io)
 - [ ] [[Kursleiter ToDo]] - Kursleiter-Vorbereitung (Offline-Datenspende, Hardware, IP-Plan, Nested PVE Template, Dry-Run, Repo-Cleanup)
 
 ### Noch offen: Bearbeitet / Verlinkt (dedupliziert)
@@ -52,8 +54,12 @@ tags:
 - [ ] [[File System Backup]] - Abschnitt zu Drive-Image-Backups (Time Machine, Windows/Linux-Alternativen, Pro/Contra), Syncthing-Hinweis & next: [[TrueNAS]] ergänzt
 - [ ] [[PBS Erstes Backup]] - Abschnitt Failure Alerts & Verify-Jobs ergänzt
 - [ ] [[RAID und ZFS]] - Hinweis auf SMART-/ZFS-Failure-Alerts ergänzt
-- [ ] [[VM Template Aufsetzen]] - unattended-upgrades direkt in Cloud-Init packages aufgenommen
+- [ ] [[VM Template Aufsetzen]] - unattended-upgrades in Cloud-Init, automatische local-zfs/local-lvm-Erkennung & lokaler Pi-Download (nur bei ZFS im Kurs-LAN)
 - [ ] [[Mein Homelab]] - Checkboxes für Failure Alerts & Unattended-Upgrades sowie monatliche Update-Checkliste ergänzt
-- [ ] [[Obsidian Installieren]] - Linux-Installationsbefehle (Flatpak, Arch, AppImage/.deb) ergänzt
+- [ ] [[ZSH]] - Aufgeräumt, Hauptskript repariert (DISABLE_AUTO_TITLE/zstyle vor oh-my-zsh, cat-Heredoc, printf, $HOST) und verlinkt
+- [ ] [[Obsidian Installieren]] - Linux-Installationsbefehle & lokale Fileserver-Links (10.0.2.10:8080/files/) ergänzt
+- [ ] [[PBS VM installieren]] - Lokale Fileserver-Download-URL (10.0.2.10:8080/files/) & PBS Notifications ergänzt
+- [ ] [[Offsite Backup]] - Abschnitt Least Privilege (DatastoreBackup-Token, Pull-Sync mit DatastoreReader & Namespaces) ergänzt
+- [ ] [[Proxmox PVE installieren]] - Abschnitt Notifications einrichten (Failure Alerts) ergänzt
 - [ ] Nur neue Links in MOCs & Kursplan: [[Hardware]], [[Docker]], [[Netzwerk]], [[Sicherheit]], [[Storage]], [[Kursplan]]
-- [ ] Bereinigt (tailscale serve Port-Hinweis, Nested-PVE-Hinweise, TBD/Duplikate, IP Addressen -> IP Adressen, next:-Kette & Tippfehler): [[Opencloud]], [[Vaultwarden]], [[Immich]], [[Paperless-ngx]], [[Syncthing]], [[HTTPS & Eigene Domain]], [[Tailscale Cheat Sheet]], [[Tailscale Installieren]], [[Proxmox PVE installieren]], [[Kursplan]], [[Übersicht]], [[Weitere Selfhosted Tools]], [[Sicherheit]], [[Virtualisierung und PVE Basics]], [[Vorstellung]], [[Uptime Kuma & Updates]], [[IP Adressen]], [[Homepage]], [[README]]
+- [ ] Bereinigt (tailscale serve Port-Hinweis, Nested-PVE-Hinweise, TBD/Duplikate, IP Addressen -> IP Adressen, next:-Kette & Tippfehler): [[Opencloud]], [[Vaultwarden]], [[Immich]], [[Paperless-ngx]], [[Syncthing]], [[HTTPS & Eigene Domain]], [[Tailscale Cheat Sheet]], [[Tailscale Installieren]], [[Kursplan]], [[Übersicht]], [[Weitere Selfhosted Tools]], [[Sicherheit]], [[Virtualisierung und PVE Basics]], [[Vorstellung]], [[Uptime Kuma & Updates]], [[IP Adressen]], [[Homepage]], [[README]]

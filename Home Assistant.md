@@ -25,7 +25,12 @@ tags:
 3. VM starten -> nach 1-2 Minuten im Browser unter http://HAOS-IP:8123 einrichten
 
 ## Option B: Mit Docker Compose (ohne Add-on-Store)
-Datei ~/docker/homeassistant/compose.yaml:
+Ordner anlegen:
+```bash
+mkdir -p /opt/stacks/homeassistant
+cd /opt/stacks/homeassistant
+```
+Datei /opt/stacks/homeassistant/compose.yaml:
 ```yaml
 services:
   homeassistant:
@@ -38,7 +43,8 @@ services:
       - ./config:/config
       - /etc/localtime:/etc/localtime:ro
 ```
-- Starten mit docker compose up -d -> erreichbar unter http://DOCKER-IP:8123 (network_mode: host ist nötig, damit Home Assistant lokale Smart-Home-Geräte per mDNS / Broadcast automatisch findet)
+- Starten mit `docker compose up -d` -> erreichbar unter http://DOCKER-IP:8123 (`network_mode: host` ist nötig, damit Home Assistant lokale Smart-Home-Geräte per mDNS / Broadcast automatisch findet)
+- **Hinweise:** Das Image ist sehr groß (~3,7 GB -> im Kurs idealerweise über [[Kurs Cache]]). Die Dateien in `./config/` (z. B. `configuration.yaml`) gehören `root` -> zum Bearbeiten `sudo nano` nutzen.
 
 ## Praxis-Tipps fürs Homelab
 - Zigbee / Matter-Geräte: USB-Stick (z. B. Sonoff Zigbee 3.0) in Proxmox unter VM -> Hardware -> Add -> USB Device durchreichen (noch schicker: ein Netzwerk-Koordinator wie SMLIGHT per LAN/PoE, dann braucht man gar kein USB-Passthrough)

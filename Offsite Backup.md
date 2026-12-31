@@ -28,3 +28,15 @@ next: "[[File System Backup]]"
 	- Der Key sollte auch ein Offsite Backup haben. z.B. Als QR-Code in Briefumschlag. NICHT am selben ort wie euer Offsite
 	- Allgemein schadet es nicht, wenn man mit allem was man in einer Wohnung finden kann nichts lesen kann, siehe [[Datenverschlüsselung]]
 - In Proxmox: beim PBS-Storage Encryption aktivieren -> den Encryption Key unbedingt im Passwortmanager UND einmal auf Papier sichern (ohne Key ist das Backup wertlos!)
+
+## WICHTIG: Least Privilege (Schutz vor Ransomware & Löschung)
+- Problem: Wenn sich PVE mit root@pam am PBS anmeldet und euer Server gehackt oder von Ransomware verschlüsselt wird, kann der Angreifer direkt alle Backups im PBS mitlöschen
+- Lokaler PBS (Push mit minimalen Rechten):
+	- Im PBS unter Access Control einen eigenen User (z. B. backup@pbs) + API Token anlegen
+	- Unter Permissions dem Token nur die Rolle DatastoreBackup auf den Datastore (bzw. Namespace) geben -> darf neue Backups schreiben, aber keine alten Backups löschen oder überschreiben
+	- Aufräumen (Prune & Garbage Collection) läuft dann nur noch als Zeitplan direkt im PBS, niemals vom PVE aus
+- Offsite-PBS / Buddy-Backup (Pull statt Push!):
+	- Noch sicherer: Der entfernte Offsite-PBS holt sich die Backups selbst per Sync Job (Pull) von eurem lokalen PBS ab
+	- Dafür bekommt der Offsite-PBS auf eurem lokalen PBS nur einen Read-Only-Token (Rolle DatastoreReader)
+	- Vorteil: Auf eurem lokalen Server liegen gar keine Zugangsdaten für den Offsite-PBS -> selbst bei komplettem Hack eures Heimservers kann niemand die Offsite-Backups löschen
+	- Beim Buddy-Backup zusätzlich eigene Namespaces pro Person anlegen (zusammen mit Client-Side Encryption sieht niemand fremde Daten)

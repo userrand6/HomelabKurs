@@ -48,3 +48,7 @@ tags:
 | Strg+R | In alten Befehlen suchen |
 | Strg+C | Laufenden Befehl abbrechen |
 | Strg+L | Bildschirm aufräumen |
+
+## Siehe auch
+- [[ZSH]] - Oh My Zsh, Hostname im Fenstertitel & weitere Shortcuts
+- [[VIM]] - Vim-Kurzübersicht

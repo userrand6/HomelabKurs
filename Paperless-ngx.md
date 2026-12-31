@@ -17,8 +17,8 @@ tags:
 ## Mit Docker Compose installieren
 1. Ordner anlegen:
 ```bash
-mkdir -p ~/docker/paperless/data ~/docker/paperless/media ~/docker/paperless/consume ~/docker/paperless/export
-cd ~/docker/paperless
+mkdir -p /opt/stacks/paperless/data /opt/stacks/paperless/media /opt/stacks/paperless/consume /opt/stacks/paperless/export
+cd /opt/stacks/paperless
 ```
 
 2. Datei .env anlegen (Secret Key und Passwort unbedingt ändern und im Passwortmanager sichern):
@@ -28,8 +28,8 @@ PAPERLESS_OCR_LANGUAGE=deu+eng
 PAPERLESS_TIME_ZONE=Europe/Berlin
 PAPERLESS_ADMIN_USER=admin
 PAPERLESS_ADMIN_PASSWORD=HIER-SICHERES-PASSWORT
-# Optional falls per HTTPS / Tailscale Serve erreichbar:
-# PAPERLESS_URL=https://docker.euer-tailnet.ts.net
+# Pflicht sobald ihr per HTTPS / tailscale serve zugreift (sonst CSRF-Fehler 403 beim Login!):
+# PAPERLESS_URL=https://docker.euer-tailnet.ts.net:8444
 ```
 
 3. Datei compose.yaml anlegen (MVP mit SQLite + Redis):
@@ -60,11 +60,12 @@ services:
       - ./consume:/usr/src/paperless/consume
 ```
 
-4. Starten:
+4. Starten (Image ist ~4,2 GB groß; beim ersten Start ca. 1 Minute warten, während SQLite-Migrationen und der Admin-User angelegt werden):
 ```bash
 docker compose up -d
+docker compose logs -f
 ```
-5. Im Browser auf Port 8000 öffnen (oder per tailscale serve --bg --https=8444 http://localhost:8000, falls Port 443 auf der VM schon von OpenCloud belegt ist – siehe [[HTTPS & Eigene Domain]])
+5. Im Browser auf Port 8000 öffnen (oder per `sudo tailscale serve --bg --https=8444 http://localhost:8000` bzw. eigene Subdomain per `sudo tailscale serve --service=svc:paperless --https=443 http://127.0.0.1:8000` – siehe [[HTTPS & Eigene Domain]]. **Wichtig:** Wenn ihr `tailscale serve` nutzt, `PAPERLESS_URL` in der `.env` einkommentieren (das `#` entfernen) und anpassen, danach `docker compose up -d` erneut ausführen, sonst schlägt der Login mit CSRF-Fehler 403 fehl!)
 
 ## Praxis-Tipps
 - Alles was ihr in den consume-Ordner werft, wird automatisch eingelesen und verschlagwortet

@@ -9,6 +9,7 @@ next: "[[Virtualisierung und PVE Basics]]"
 ---
 
 # Installation
+### 1x Vormachen, dann selber probieren, VM menschen richten mit mir ihre VMs ein
 1. Boot Stick erstellen (ISO von [proxmox.com](https://www.proxmox.com/en/downloads))
 	1. Windows: Rufus (DD-Modus wählen) oder BalenaEtcher
 	2. Mac: BalenaEtcher
@@ -54,3 +55,11 @@ Sonst schlagen Updates fehl, weil standardmäßig das kostenpflichtige Enterpris
 2. Enterprise-Repos (pve-enterprise, ggf. ceph-...-enterprise) markieren -> Disable
 3. Add -> No-Subscription auswählen -> hinzufügen
 4. Unter Updates -> Refresh -> Upgrade (oder in der Shell: apt update && apt dist-upgrade -y)
+
+# Notifications einrichten (Failure Alerts)
+Meldet automatisch kaputte Backups, SMART-Festplattenwarnungen, ZFS-Fehler und verfügbare Updates – sonst bleiben Probleme oft monatelang unbemerkt:
+1. Links Datacenter anklicken -> Notifications -> Notification Targets -> Add
+2. Ziel wählen: z. B. SMTP (euer Mail-Account) oder Webhook (sehr einfach ohne Mailserver: ntfy.sh App am Handy installieren, zufälliges Topic abonnieren und als Webhook eintragen – oder Discord / Gotify)
+3. Ziel auswählen -> auf Test klicken und prüfen ob die Testmeldung ankommt
+4. Unter Notification Matchers prüfen, dass das neue Ziel aktiv ist (Standard meldet Fehler & Warnungen)
+- Dasselbe später auch im PBS unter Configuration -> Notifications einrichten (mehr Details in [[Uptime Kuma & Updates]])

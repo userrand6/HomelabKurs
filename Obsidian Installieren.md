@@ -7,13 +7,18 @@ tags:
 next: "[[Proxmox PVE installieren]]"
 ---
 ## Dokumentation
-Eins der wichtigsten Dinge an einem Homelab ist die Dokumentation. Ihr werdet vergessen was ihr getan habt, da kann euch eine ausreichende dokumentation sehr viel Zeit und nerven sparen. Daher meine Empfehlung: Probiert Obsidian für diesen Kurs aus.
+Eins der wichtigsten Dinge an einem Homelab ist die Dokumentation. Ihr werdet vergessen was ihr getan habt, da kann euch eine ausreichende dokumentation sehr viel Zeit und nerven sparen.
+
+Daher meine Empfehlung: Probiert Obsidian für diesen Kurs aus.
 
 # Obsidian Installieren
+Im Kurs am schnellsten direkt vom lokalen Fileserver laden (spart LTE): http://10.0.2.10:8080/files/
+
 ### Mac
 ```bash
 brew install obsidian
 ```
+oder .dmg von http://10.0.2.10:8080/files/ (zuhause: https://obsidian.md/download)
 ### Linux
 ```bash
 # Flatpak (funktioniert auf fast jeder Distro)
@@ -24,15 +29,21 @@ flatpak install flathub md.obsidian.Obsidian
 sudo pacman -S obsidian
 ```
 
-oder AppImage / .deb von https://obsidian.md/download
+oder AppImage / .deb von http://10.0.2.10:8080/files/ (zuhause: https://obsidian.md/download)
 ### Windows
 ```powershell
 winget install Obsidian.Obsidian
 ```
-oder Installer von https://obsidian.md/download
+oder Installer (.exe) von http://10.0.2.10:8080/files/ (zuhause: https://obsidian.md/download)
 
 # Dieses Repo Klonen
-https://github.com/userrand6/HomelabKurs.git
+Im Kurs am schnellsten als ZIP vom Fileserver: http://10.0.2.10:8080/files/HomelabKurs.zip (entpacken und fertig)
+
+oder über GitHub / Git:
+https://github.com/userrand6/HomelabKurs.git - Code - Download ZIP
+
+oder
+
 ```
 git clone https://github.com/userrand6/HomelabKurs.git
 ```

@@ -43,7 +43,21 @@ ollama run qwen3.5:2b
 ```
 (Bei genug freiem RAM auch qwen3.5:4b testen)
 
-2. Optional ChatGPT-ähnliche Weboberfläche (Open WebUI) per Docker Compose (~/docker/open-webui/compose.yaml):
+2. Ollama für Docker-Container erreichbar machen (sonst bekommt Open WebUI `Connection refused`, weil Ollama per systemd standardmäßig nur auf `127.0.0.1:11434` lauscht, `host.docker.internal` im Container aber auf das Docker-Bridge-Gateway z. B. `172.17.0.1` zeigt):
+```bash
+sudo mkdir -p /etc/systemd/system/ollama.service.d
+printf "[Service]\nEnvironment=\"OLLAMA_HOST=0.0.0.0\"\n" | sudo tee /etc/systemd/system/ollama.service.d/override.conf
+sudo systemctl daemon-reload
+sudo systemctl restart ollama
+```
+- Sicherheitshinweis: Port `11434` ist damit im lokalen Netz ohne Passwort erreichbar -> nur im vertrauenswürdigen Heimnetz nutzen oder per UFW auf das Docker-Subnetz begrenzen (siehe [[Heimserver Hardening]]).
+
+3. Optional ChatGPT-ähnliche Weboberfläche (Open WebUI) per Docker Compose:
+```bash
+mkdir -p /opt/stacks/open-webui/data
+cd /opt/stacks/open-webui
+```
+Datei `/opt/stacks/open-webui/compose.yaml`:
 ```yaml
 services:
   open-webui:
@@ -58,5 +72,6 @@ services:
     volumes:
       - ./data:/app/backend/data
 ```
-- Starten mit docker compose up -d -> im Browser auf Port 3002 öffnen (oder per tailscale serve)
+- Starten mit `docker compose up -d` -> ca. 45-60 Sekunden warten (lädt beim ersten Start ein kleines Embedding-Modell `all-MiniLM-L6-v2` von HuggingFace herunter) und im Browser auf Port 3002 öffnen (oder per `sudo tailscale serve --bg --https=8447 http://localhost:3002` bzw. eigene Subdomain per `sudo tailscale serve --service=svc:llm --https=443 http://127.0.0.1:3002` – siehe [[HTTPS & Eigene Domain]])
+- **Ressourcen-Hinweis:** Das Image ist sehr groß (~6,15 GB, ~6,6 GB auf der Platte, ~740 MB RAM im Leerlauf ohne Modell) -> auf 32-GB-VMs und über LTE auf Speicherplatz & Datenvolumen achten.
 - Alternative ohne Docker: llama.cpp (maximale Kontrolle auf CPU) oder Strata (für große MoE-Modelle wie Qwen4)

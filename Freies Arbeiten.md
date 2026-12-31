@@ -12,6 +12,8 @@ tags:
 - Neue Dienste, Ports und Pfade direkt in [[Mein Homelab]] festhalten
 
 ## Quick Wins (15-30 Min)
+- [[VM in Proxmox erstellen]] - eigene VM komplett über die Proxmox-UI anlegen (alle Wizard-Felder erklärt)
+- [[ZSH]] - komfortableres Terminal mit Oh My Zsh, Aliases & Hostname im Fenstertitel
 - [[Uptime Kuma & Updates]] - Monitoring + Benachrichtigung wenn was ausfällt
 - [[Vaultwarden]] - eigener Passwortmanager (Bitwarden-kompatibel)
 - [[Homepage]] - schicke Startseite für alle eure Dienste
@@ -23,6 +25,7 @@ tags:
 - [[Paperless-ngx]] - Briefe & PDFs scannen mit automatischer Volltextsuche (OCR)
 - [[AdGuard Home & Pi-hole]] - netzwerkweiter Werbeblocker + lokales DNS
 - [[Home Assistant]] - lokales Smart Home (am besten als eigene HAOS-VM auf Proxmox)
+- [[Jellyfin]] - eigenes Netflix für Filme, Serien & Musik (Hardware-Encoding am einfachsten im LXC)
 
 ## Fortgeschritten
 - [[HTTPS & Eigene Domain]] - eigene Domain oder Tailscale-Sidecars für HTTPS pro Dienst

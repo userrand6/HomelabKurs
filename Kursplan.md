@@ -30,24 +30,27 @@ tags:
  - Tag 2
 	 - Vormittag:
 		 - [[VM Template Aufsetzen]] (10 min, nur script laufen lassen)
-			 - Requires: Datenspende, aka allen nen bundle an isos per skript draufladen
 		 - [[SSH]]
+		 - [[Kurs Cache]] (nur eigene HW im Kurs-LAN: apt.sh vor Docker, docker.sh direkt danach)
 		 - [[Docker installieren]]
-			 - Geht das auch per datenspende/ cache/ oä
 		 - [[Opencloud]] mit provided Docker Compose Installieren
-			 - 10 min block
+			 - 10 min Block
 				 - Was ist docker
 		 - [[PBS Erstes Backup]]
 	 - Nachmittag
 		 - PBS Mach mal was kaputt/ Rollback
 		 - Mit vorgegebenen Compose Files dienste aufsetzen
 		 - Übriggebliebenes Troubleshooten
-		 - Optional 10 min
+		 - Optional
 			 - [[IPv6]]
+			 - [[Lokale LLMs|Local LLM]]
+		 - Austausch: Was habt ihr den Nachmittag über so gemacht
 - Tag 3 
 	 - [[Offsite Backup]]
 	 - [[File System Backup]]
 	 - [[Freies Arbeiten]]
+	 - Vorm mittagessen: 
+		 - Austausch: Was habt ihr den Nachmittag über so gemacht
 	 - Ausblick: 
 		 - [[TrueNAS]]
 		 - [[HexOS]]
@@ -57,3 +60,5 @@ tags:
  - Tag 4
 	 - Alles Soweit festhalten das es zuhause wieder läuft
 	 - [[Zuhause einrichten (Heim-IP)]]
+	 - Docker/ APT Caches entfernen ([[Kurs Cache]])
+	 - Rotation/Doku

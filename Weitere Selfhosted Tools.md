@@ -17,7 +17,7 @@ tags:
 | Smart Home   | [[Home Assistant]]                             | Der Standard für Smart Home (Licht, Heizung, Solar, Automationen) -> am besten als eigene HAOS-VM auf Proxmox statt nur als Container |
 | Fotos        | [[Immich]]                                     | Google-Fotos-Ersatz mit Handy-Auto-Backup und KI-Suche                                                                                |
 | Dokumente    | [[Paperless-ngx]]                              | Digitales Archiv mit OCR-Volltextsuche für Briefe & PDFs                                                                              |
-| Medien       | Jellyfin                                       | Eigenes Netflix für Filme & Serien (komplett Open Source, kein Abo)                                                                   |
+| Medien       | [[Jellyfin]]                                   | Eigenes Netflix für Filme & Serien (komplett Open Source, kein Abo)                                                                   |
 | Audio        | Audiobookshelf                                 | Selbstgehosteter Hörbuch- und Podcast-Server mit guten Handy-Apps                                                                     |
 | Musik        | Navidrome                                      | Eigener Musik-Streaming-Server (Spotify-Alternative für lokale MP3/FLAC)                                                              |
 | PDF-Tools    | Stirling-PDF                                   | Lokales Schweizer Taschenmesser für PDFs (zusammenfügen, komprimieren, schwärzen)                                                     |

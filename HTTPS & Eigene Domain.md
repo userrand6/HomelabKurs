@@ -13,12 +13,17 @@ tags:
 
 ## Stufe 1: Kostenlos ohne eigene Domain (Tailscale Serve)
 - Voraussetzung: MagicDNS und HTTPS Certificates im Tailscale Admin-Panel aktiviert (siehe [[Tailscale Installieren]])
-- Für einen Dienst auf dem Host:
+- Für einen Dienst auf dem Host (auf Debian-VMs als normaler User mit `sudo`, oder einmalig `sudo tailscale set --operator=$USER` ausführen):
 ```bash
-tailscale serve --bg http://localhost:PORT
+sudo tailscale serve --bg http://localhost:PORT
 ```
 - Vorteil: Gültiges Let's Encrypt Zertifikat in 10 Sekunden, kein offener Port, kostenlos
-- Achtung: Ein normaler tailscale serve Befehl belegt Port 443 der VM für genau einen Dienst -> für einen zweiten Dienst auf derselben VM einfach --https=8443 (usw.) ergänzen (z. B. tailscale serve --bg --https=8443 http://localhost:8080)
+- Achtung: Ein normaler tailscale serve Befehl belegt Port 443 der VM für genau einen Dienst -> für einen zweiten Dienst auf derselben VM einfach `--https=8443` (usw.) ergänzen (z. B. `sudo tailscale serve --bg --https=8443 http://localhost:8080`)
+- Noch schicker (eigene Subdomain pro Dienst auf derselben VM ohne Docker-Sidecars): Tailscale Services nutzen:
+```bash
+sudo tailscale serve --service=svc:opencloud --https=443 http://127.0.0.1:9200
+```
+	- Ergibt https://opencloud.euer-tailnet.ts.net auf Port 443 (Voraussetzung: VM hat im Tailscale Admin-Panel ein ACL-Tag wie tag:server und der Service svc:opencloud wird dort unter Services einmal angelegt/genehmigt)
 - Für mehrere Docker-Dienste mit jeweils eigenem Namen (z. B. immich.tailnet.ts.net, vault.tailnet.ts.net): Tailscale als Docker-Sidecar-Container pro Stack nutzen
 
 ## Stufe 2: Eigene Domain (ca. 5-10 Euro pro Jahr)
