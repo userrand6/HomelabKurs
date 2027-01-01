@@ -1,8 +1,58 @@
-# OS files
+# OS & editor files
 .DS_Store
 Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
 
 # Obsidian local/per-user state
 .trash/
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+
+# Environment files, secrets, keys & certificates
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Course cache runtime data & downloaded files
+kurs-cache/data/
+kurs-cache/files/
+
+# Disk images, ISOs, installers & archives
+*.iso
+*.qcow2
+*.qcow2.xz
+*.img
+*.raw
+*.vmdk
+*.ova
+*.dmg
+*.exe
+*.msi
+*.deb
+*.rpm
+*.AppImage
+*.pkg
+*.tar
+*.tar.gz
+*.tgz
+*.tar.zst
+*.xz
+*.zip
+*.7z
+
+# Logs, backups & local scratch/dry-run reports
+*.log
+*.tmp
+*.bak
+Dry-Run Findings.md
